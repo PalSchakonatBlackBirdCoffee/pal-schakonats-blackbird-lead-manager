@@ -34,7 +34,8 @@ Leave out anything that does not apply.
 **Before step 4:** Close your dialer. I tell you when, and when it is free again. Nothing gets dialled.
 **You get:** what the list contains and where the leads end up.
 **Questions:** every question for the whole run at once: mode or area if unclear, and the
-`adversus-entry` questions (which rows, campaign, `Save lead as`).
+`adversus-entry` questions (which rows, campaign, `Save lead as`). In mode 1 and 2, do not ask
+new or existing: both 1a and 1b go in (booker's instruction, 2026-11-10).
 
 Show only this run's times, with step 3 as a total. Do not repeat the plan as a paragraph. If the
 app shows a recap box, write only: `Plan is ready, waiting for your answers.`
@@ -422,16 +423,23 @@ check could not run, say so in plain words.
 
 ## Step 9, offer to enter the list into Adversus
 
-If the booker already answered this at the start, skip the question and run `adversus-entry` with
-that answer. Otherwise, after the tables, ask one question, in the table's language, with the row
-count of each group:
+**Mode 1 and 2:** always both groups, never ask which. Write one line in the chat, in the table's
+language, with the count of each group:
 
-> Vill du att jag lägger in dem i Adversus som private callbacks? (a) bara nya (1a, N st), (b) bara befintliga utan samtal (1b, N st), (c) båda
+> Båda grupperna går in: N nya (1a) och N befintliga utan samtal (1b).
 
-> Skal jeg lægge dem ind i Adversus som private callbacks? (a) kun nye (1a, N stk), (b) kun eksisterende uden samtale (1b, N stk), (c) begge
+> Begge grupper kommer ind: N nye (1a) og N eksisterende uden samtale (1b).
 
-Then stop. On an answer, run `adversus-entry` with that choice: it creates the 1a rows and refreshes
-the 1b rows, and asks for campaign and rows itself. On no, the run is done. Never offer table 2.
+**Mode 3:** ask which group, with the row count of each:
+
+> (a) bara nya (1a, N st), (b) bara befintliga utan samtal (1b, N st), (c) båda
+
+> (a) kun nye (1a, N stk), (b) kun eksisterende uden samtale (1b, N stk), (c) begge
+
+If the booker already said yes to entering at the start, run `adversus-entry` right away.
+Otherwise, after the tables, ask whether to enter them as private callbacks (mode 3 with the group
+question above), then stop. On yes, run `adversus-entry`: it creates the 1a rows and refreshes the
+1b rows, and asks for campaign and rows itself. On no, the run is done. Never offer table 2.
 
 ## The rule that outranks everything above
 

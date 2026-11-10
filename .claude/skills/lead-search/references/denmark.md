@@ -91,7 +91,9 @@ switchboard `(omstilling)`.
 - Not found: `ikke fundet`
 - Maps only: **`Kun Maps`**
 - Table 1 groups: `1a. Nye, ikke i Adversus` and `1b. I Adversus, ingen har talt med dem`
-- Closing question: `Skal jeg lægge dem ind i Adversus som private callbacks? (a) kun nye (1a, N stk), (b) kun eksisterende uden samtale (1b, N stk), (c) begge`
+- Closing question: `Skal jeg lægge dem ind i Adversus som private callbacks?`
+- Group line, mode 1 and 2: `Begge grupper kommer ind: N nye (1a) og N eksisterende uden samtale (1b).`
+- Group question, mode 3: `(a) kun nye (1a, N stk), (b) kun eksisterende uden samtale (1b, N stk), (c) begge`
 
 ## Adversus
 

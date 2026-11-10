@@ -1,6 +1,6 @@
 ---
 name: adversus-entry
-description: "Put the untouched leads from a Swedish ringlista or Danish ringeliste into an Adversus campaign as private callbacks, through Adversus' own API from a logged-in Claude in Chrome tab (the dialer page is the fallback), so the booker can start dialling them without typing anything. Two kinds of rows: new companies (table 1a) are created, and companies already in Adversus that nobody has spoken to (table 1b) are refreshed with a note and a callback. Use this whenever the user wants leads added, created, entered or imported into Adversus, wants existing leads put on callback, says lägg in leads, lägg in listan, skapa leads, sätt callback, læg dem ind, add these to Adversus, put them in the dialer, or hands over a list file and asks for it to be entered. Use it as the closing offer of lead-search too, after the file is written. The booker picks new, existing or both, then the campaign and the rows, before anything is written. Rows in table 2 (real conversations) are never touched. Every lead gets the number to dial, the contact people in the note, and a private callback in 5 minutes with status Callback, and every lead is read back out of the CRM afterwards to prove it landed."
+description: "Put the untouched leads from a Swedish ringlista or Danish ringeliste into an Adversus campaign as private callbacks, through Adversus' own API from a logged-in Claude in Chrome tab (the dialer page is the fallback), so the booker can start dialling them without typing anything. Two kinds of rows: new companies (table 1a) are created, and companies already in Adversus that nobody has spoken to (table 1b) are refreshed with a note and a callback. Use this whenever the user wants leads added, created, entered or imported into Adversus, wants existing leads put on callback, says lägg in leads, lägg in listan, skapa leads, sätt callback, læg dem ind, add these to Adversus, put them in the dialer, or hands over a list file and asks for it to be entered. Use it as the closing offer of lead-search too, after the file is written. The booker picks new, existing or both (a list from lead-search mode 1 or 2 always takes both), then the campaign and the rows, before anything is written. Rows in table 2 (real conversations) are never touched. Every lead gets the number to dial, the contact people in the note, and a private callback in 5 minutes with status Callback, and every lead is read back out of the CRM afterwards to prove it landed."
 ---
 
 # Adversus entry
@@ -114,7 +114,9 @@ blocked. `bbSetup` in the next step returns the campaign name for that id, which
 
 ## Step 2 - Ask which rows
 
-First the group, unless the booker already answered the closing question of `lead-search`:
+First the group. A list from `lead-search` mode 1 or 2 always takes both: do not ask, just write
+how many are new (1a) and how many already in Adversus (1b). Otherwise ask, unless the booker
+already answered:
 
 > (a) bara nya (1a, N st), (b) bara befintliga utan samtal (1b, N st), (c) båda
 
