@@ -57,9 +57,6 @@ Run on its own, send one short message in English before any work:
 
 - **What happens:** the chosen rows go into Adversus as private callbacks with a note, and every
   lead is read back afterwards to prove it landed.
-- **Your dialer: close it during this step, ca 1 min.** No dialer page is opened, but the writes
-  use dialer sessions, and running them next to an open dialer is not tested yet. It never dials
-  anyone.
 - **Takes:** a few seconds per lead, plus the questions.
 - **You need:** Chrome logged in to Adversus.
 - **You get:** the leads in your callback queue, each due 5 minutes after it is saved.
@@ -353,9 +350,9 @@ creating twenty two leads, because a callback five minutes out counts as `Upcomi
 does not become yours until it is due. That number looking wrong does not mean anything went
 wrong, and it looking right would not have meant anything either.
 
-## Step 9 - Give the dialer back
+## Step 9 - Report
 
-Close the tabs you opened. Then say `Dialer free, you can use Adversus again.`
+Close the tabs you opened.
 
 Then report: how many leads went in, which campaign, and anything a row carries that he should know
 before it comes up in his queue. A row with an empty postnummer, a switchboard in another town, a

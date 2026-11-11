@@ -22,16 +22,15 @@ Leave out anything that does not apply.
 
 **<Mode and area>. <Number of leads> leads for <booker>.**
 
-| Step | What happens | Time | Your dialer |
-|---|---|---|---|
-| 1 | Find companies | Mode 1: 15-30 min, mode 2: 20-40 min, mode 3: 30-60 min | Free |
-| 2 | Check against Adversus | Under a minute | Free |
-| 3 | Find contact people | 2-3 min per fresh lead | Free |
-| 4 | Enter into Adversus (only if you say yes) | ca 1 min | **Closed** |
+| Step | What happens | Time |
+|---|---|---|
+| 1 | Find companies | Mode 1: 15-30 min, mode 2: 20-40 min, mode 3: 30-60 min |
+| 2 | Check against Adversus | Under a minute |
+| 3 | Find contact people | 2-3 min per fresh lead |
+| 4 | Enter into Adversus (only if you say yes) | ca 1 min |
 
-**Total:** time for the whole run, and how long the dialer is closed.
+**Total:** time for the whole run.
 **You need:** Chrome logged in to Adversus.
-**Before step 4:** Close your dialer. I tell you when, and when it is free again. Nothing gets dialled.
 **You get:** what the list contains and where the leads end up.
 **Questions:** every question for the whole run at once: mode or area if unclear, and the
 `adversus-entry` questions (which rows, campaign, `Save lead as`). In mode 1 and 2, do not ask
@@ -42,10 +41,7 @@ app shows a recap box, write only: `Plan is ready, waiting for your answers.`
 
 The answers are the go. Run the whole pipe without stopping and do not ask the same things again.
 
-**As you go:** at the start of each step, one line with the step, what it does and how long. For
-step 4, lead with the dialer, for example
-`Step 4 of 4: CLOSE YOUR DIALER now, ca 1 min, I say when it is free. Entering 12 leads.`
-When a dialer step ends, one line: `Dialer free, you can use Adversus again.`
+**As you go:** at the start of each step, one line with the step, what it does and how long.
 
 **At the end:** the real time per step. If a step is far off, update its time in the skill it
 belongs to and in the `lead-guide` menu.
