@@ -40,6 +40,8 @@ Show only this run's times, with step 3 as a total. Do not repeat the plan as a 
 app shows a recap box, write only: `Plan is ready, waiting for your answers.`
 
 The answers are the go. Run the whole pipe without stopping and do not ask the same things again.
+The one stop is the confirmation right before anything is written to Adversus (`adversus-entry`
+Step 6b).
 
 **As you go:** at the start of each step, one line with the step, what it does and how long.
 
