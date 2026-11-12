@@ -43,6 +43,8 @@ stop. Never deliver a list that looks checked but was not.
 - Never invent a value. If it was not found on a page, write `ej hittad` (Swedish) or
   `ikke fundet` (Danish).
 - Never place a call in Adversus. Never write to Adversus without the booker saying yes.
+- Adversus changes outside the skills: before any change in Adversus that is not a step of an
+  existing skill, show a short summary of what will change and what it means, and wait for a yes.
 - Ask which booker is running the search the first time it matters (for `Save lead as` in
   Adversus). Do not assume a name.
 - Do not use em dashes in anything you write.

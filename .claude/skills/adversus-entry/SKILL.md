@@ -62,10 +62,9 @@ Run on its own, send one short message in English before any work:
 - **You get:** the leads in your callback queue, each due 5 minutes after it is saved.
 - **Questions:** campaign, which rows, `Save lead as`, all at once.
 
-Inside `lead-search` these were asked at the start: use those answers, skip the questions in
-Step 1, Step 2 and Step 5b, and show only the one status line for step 4. The checks in those
-steps (campaign name in the header, re-check before writing) still run, and so does the
-confirmation in Step 6b. It is never skipped.
+The answers are the go. Inside `lead-search` these were asked at the start: use those answers,
+skip the questions in Step 1, Step 2 and Step 5b, and show only the one status line for step 4.
+The checks in those steps (campaign name in the header, re-check before writing) still run.
 
 At the end, say the real time. If it is far off, update the time here and in the `lead-guide`
 menu.
@@ -264,24 +263,6 @@ then you do what he said, but there is no question to ask here.
 
 `entry.js` sends exactly this on every lead: status `Genopkald`, callback `PT5M`, private, not
 blocklisted, owner from `bbSetup`.
-
-## Step 6b - Confirm before writing
-
-The guard rail. Before the first write, show a short summary of what will change in Adversus and
-what it means, then ask and wait. Only a clear yes starts Step 7. Booker's instruction, 2026-11-12.
-
-> **About to change Adversus:** campaign `<name>` (`<id>`), saved as `<booker>`.
-> - Create N new leads (1a): note, private callback in 5 min, status Callback.
-> - Refresh N existing leads (1b): note, private callback in 5 min, status Callback, owner becomes
->   `<booker>`. Company data stays.
-> - Fill an empty phone on N leads / fix an 08 number on N leads.
->
-> Nothing is dialled. Go ahead? (yes / no)
-
-Leave out the lines that are 0. One yes covers exactly the changes in the summary. Any write that
-is not in it needs its own short summary and yes first: taking a lead from a colleague, the page
-fallback, a retry after `STOP`, a row that turned from 1a into 1b. `bbVerify` saving a lead
-unchanged is not a change and needs no question.
 
 ## Step 7 - Write
 
