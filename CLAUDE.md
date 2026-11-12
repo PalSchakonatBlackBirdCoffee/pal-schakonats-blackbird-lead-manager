@@ -19,6 +19,7 @@ All skills are in `.claude/skills/`. Read the `SKILL.md` before using one.
   or a whole area. Country specifics live in `references/sweden.md` and `references/denmark.md`.
 - `adversus-check` checks a list against Adversus. Read only.
 - `adversus-entry` enters the fresh leads into an Adversus campaign.
+- `weekly-report` builds the weekly lead report from the lists and Adversus. Read only. Runs Mondays.
 
 ## How to start
 

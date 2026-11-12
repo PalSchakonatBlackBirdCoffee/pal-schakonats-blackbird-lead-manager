@@ -1,0 +1,3743 @@
+# Swedish postcode to län. From GeoNames SE.zip (CC BY 4.0, geonames.org), downloaded 2026-11-11.
+# P3 = every postcode starting with these 3 digits is in this län. P5 = exact postcode, for prefixes that cross a län border.
+# T = town, used when a list row has no postcode; only towns that sit in one län.
+P3	100	Stockholm
+P3	101	Stockholm
+P3	102	Stockholm
+P3	103	Stockholm
+P3	104	Stockholm
+P3	105	Stockholm
+P3	106	Stockholm
+P3	107	Stockholm
+P3	109	Stockholm
+P3	110	Stockholm
+P3	111	Stockholm
+P3	112	Stockholm
+P3	113	Stockholm
+P3	114	Stockholm
+P3	115	Stockholm
+P3	116	Stockholm
+P3	117	Stockholm
+P3	118	Stockholm
+P3	120	Stockholm
+P3	121	Stockholm
+P3	122	Stockholm
+P3	123	Stockholm
+P3	124	Stockholm
+P3	125	Stockholm
+P3	126	Stockholm
+P3	127	Stockholm
+P3	128	Stockholm
+P3	129	Stockholm
+P3	130	Stockholm
+P3	131	Stockholm
+P3	132	Stockholm
+P3	133	Stockholm
+P3	134	Stockholm
+P3	135	Stockholm
+P3	136	Stockholm
+P3	137	Stockholm
+P3	138	Stockholm
+P3	139	Stockholm
+P3	141	Stockholm
+P3	142	Stockholm
+P3	143	Stockholm
+P3	144	Stockholm
+P3	145	Stockholm
+P3	146	Stockholm
+P3	147	Stockholm
+P3	148	Stockholm
+P3	149	Stockholm
+P3	150	Stockholm
+P3	151	Stockholm
+P3	152	Stockholm
+P3	153	Stockholm
+P3	155	Stockholm
+P3	161	Stockholm
+P3	162	Stockholm
+P3	163	Stockholm
+P3	164	Stockholm
+P3	165	Stockholm
+P3	167	Stockholm
+P3	168	Stockholm
+P3	169	Stockholm
+P3	170	Stockholm
+P3	171	Stockholm
+P3	172	Stockholm
+P3	173	Stockholm
+P3	174	Stockholm
+P3	175	Stockholm
+P3	176	Stockholm
+P3	177	Stockholm
+P3	178	Stockholm
+P3	179	Stockholm
+P3	181	Stockholm
+P3	182	Stockholm
+P3	183	Stockholm
+P3	184	Stockholm
+P3	185	Stockholm
+P3	186	Stockholm
+P3	187	Stockholm
+P3	190	Stockholm
+P3	191	Stockholm
+P3	192	Stockholm
+P3	193	Stockholm
+P3	194	Stockholm
+P3	195	Stockholm
+P3	196	Stockholm
+P3	197	Stockholm
+P3	200	Skåne
+P3	201	Skåne
+P3	202	Skåne
+P3	203	Skåne
+P3	205	Skåne
+P3	207	Skåne
+P3	208	Skåne
+P3	209	Skåne
+P3	211	Skåne
+P3	212	Skåne
+P3	213	Skåne
+P3	214	Skåne
+P3	215	Skåne
+P3	216	Skåne
+P3	217	Skåne
+P3	218	Skåne
+P3	220	Skåne
+P3	221	Skåne
+P3	222	Skåne
+P3	223	Skåne
+P3	224	Skåne
+P3	225	Skåne
+P3	226	Skåne
+P3	227	Skåne
+P3	228	Skåne
+P3	230	Skåne
+P3	231	Skåne
+P3	232	Skåne
+P3	233	Skåne
+P3	234	Skåne
+P3	235	Skåne
+P3	236	Skåne
+P3	237	Skåne
+P3	238	Skåne
+P3	239	Skåne
+P3	240	Skåne
+P3	241	Skåne
+P3	242	Skåne
+P3	243	Skåne
+P3	244	Skåne
+P3	245	Skåne
+P3	246	Skåne
+P3	247	Skåne
+P3	250	Skåne
+P3	251	Skåne
+P3	252	Skåne
+P3	253	Skåne
+P3	254	Skåne
+P3	255	Skåne
+P3	256	Skåne
+P3	257	Skåne
+P3	258	Skåne
+P3	259	Skåne
+P3	260	Skåne
+P3	261	Skåne
+P3	262	Skåne
+P3	263	Skåne
+P3	264	Skåne
+P3	265	Skåne
+P3	267	Skåne
+P3	268	Skåne
+P3	269	Skåne
+P3	270	Skåne
+P3	271	Skåne
+P3	272	Skåne
+P3	273	Skåne
+P3	274	Skåne
+P3	275	Skåne
+P3	276	Skåne
+P3	277	Skåne
+P3	281	Skåne
+P3	282	Skåne
+P3	283	Skåne
+P3	284	Skåne
+P3	285	Kronoberg
+P3	287	Kronoberg
+P3	288	Skåne
+P3	289	Skåne
+P3	291	Skåne
+P3	294	Blekinge
+P3	295	Skåne
+P3	296	Skåne
+P3	297	Skåne
+P3	298	Skåne
+P3	300	Halland
+P3	301	Halland
+P3	302	Halland
+P3	305	Halland
+P3	308	Halland
+P3	310	Halland
+P3	311	Halland
+P3	312	Halland
+P3	313	Halland
+P3	314	Halland
+P3	332	Jönköping
+P3	334	Jönköping
+P3	342	Kronoberg
+P3	343	Kronoberg
+P3	350	Kronoberg
+P3	351	Kronoberg
+P3	352	Kronoberg
+P3	355	Kronoberg
+P3	358	Kronoberg
+P3	359	Kronoberg
+P3	361	Kalmar
+P3	363	Kronoberg
+P3	370	Blekinge
+P3	371	Blekinge
+P3	372	Blekinge
+P3	373	Blekinge
+P3	374	Blekinge
+P3	375	Blekinge
+P3	376	Blekinge
+P3	380	Kalmar
+P3	382	Kalmar
+P3	383	Kalmar
+P3	384	Kalmar
+P3	385	Kalmar
+P3	386	Kalmar
+P3	387	Kalmar
+P3	388	Kalmar
+P3	390	Kalmar
+P3	391	Kalmar
+P3	392	Kalmar
+P3	393	Kalmar
+P3	394	Kalmar
+P3	395	Kalmar
+P3	398	Kalmar
+P3	400	Västra Götaland
+P3	401	Västra Götaland
+P3	402	Västra Götaland
+P3	403	Västra Götaland
+P3	404	Västra Götaland
+P3	405	Västra Götaland
+P3	407	Västra Götaland
+P3	408	Västra Götaland
+P3	409	Västra Götaland
+P3	411	Västra Götaland
+P3	412	Västra Götaland
+P3	413	Västra Götaland
+P3	414	Västra Götaland
+P3	415	Västra Götaland
+P3	416	Västra Götaland
+P3	417	Västra Götaland
+P3	418	Västra Götaland
+P3	421	Västra Götaland
+P3	422	Västra Götaland
+P3	423	Västra Götaland
+P3	424	Västra Götaland
+P3	425	Västra Götaland
+P3	426	Västra Götaland
+P3	428	Västra Götaland
+P3	429	Halland
+P3	431	Västra Götaland
+P3	432	Halland
+P3	433	Västra Götaland
+P3	434	Halland
+P3	435	Västra Götaland
+P3	436	Västra Götaland
+P3	437	Västra Götaland
+P3	438	Västra Götaland
+P3	440	Västra Götaland
+P3	441	Västra Götaland
+P3	442	Västra Götaland
+P3	443	Västra Götaland
+P3	444	Västra Götaland
+P3	445	Västra Götaland
+P3	446	Västra Götaland
+P3	447	Västra Götaland
+P3	448	Västra Götaland
+P3	449	Västra Götaland
+P3	450	Västra Götaland
+P3	451	Västra Götaland
+P3	452	Västra Götaland
+P3	453	Västra Götaland
+P3	454	Västra Götaland
+P3	455	Västra Götaland
+P3	456	Västra Götaland
+P3	457	Västra Götaland
+P3	458	Västra Götaland
+P3	459	Västra Götaland
+P3	460	Västra Götaland
+P3	461	Västra Götaland
+P3	462	Västra Götaland
+P3	463	Västra Götaland
+P3	464	Västra Götaland
+P3	465	Västra Götaland
+P3	466	Västra Götaland
+P3	467	Västra Götaland
+P3	468	Västra Götaland
+P3	471	Västra Götaland
+P3	472	Västra Götaland
+P3	473	Västra Götaland
+P3	474	Västra Götaland
+P3	475	Västra Götaland
+P3	501	Västra Götaland
+P3	503	Västra Götaland
+P3	504	Västra Götaland
+P3	506	Västra Götaland
+P3	507	Västra Götaland
+P3	508	Västra Götaland
+P3	510	Västra Götaland
+P3	511	Västra Götaland
+P3	512	Västra Götaland
+P3	513	Västra Götaland
+P3	514	Västra Götaland
+P3	515	Västra Götaland
+P3	516	Västra Götaland
+P3	517	Västra Götaland
+P3	518	Västra Götaland
+P3	520	Västra Götaland
+P3	521	Västra Götaland
+P3	522	Västra Götaland
+P3	523	Västra Götaland
+P3	524	Västra Götaland
+P3	530	Västra Götaland
+P3	531	Västra Götaland
+P3	532	Västra Götaland
+P3	533	Västra Götaland
+P3	534	Västra Götaland
+P3	535	Västra Götaland
+P3	540	Västra Götaland
+P3	541	Västra Götaland
+P3	542	Västra Götaland
+P3	543	Västra Götaland
+P3	544	Västra Götaland
+P3	545	Västra Götaland
+P3	546	Västra Götaland
+P3	547	Västra Götaland
+P3	549	Västra Götaland
+P3	550	Jönköping
+P3	551	Jönköping
+P3	553	Jönköping
+P3	554	Jönköping
+P3	555	Jönköping
+P3	556	Jönköping
+P3	558	Jönköping
+P3	561	Jönköping
+P3	562	Jönköping
+P3	563	Jönköping
+P3	564	Jönköping
+P3	566	Jönköping
+P3	567	Jönköping
+P3	568	Jönköping
+P3	571	Jönköping
+P3	572	Kalmar
+P3	573	Jönköping
+P3	575	Jönköping
+P3	576	Jönköping
+P3	578	Jönköping
+P3	579	Kalmar
+P3	580	Östergötland
+P3	581	Östergötland
+P3	582	Östergötland
+P3	583	Östergötland
+P3	584	Östergötland
+P3	585	Östergötland
+P3	586	Östergötland
+P3	587	Östergötland
+P3	588	Östergötland
+P3	589	Östergötland
+P3	591	Östergötland
+P3	592	Östergötland
+P3	593	Kalmar
+P3	594	Kalmar
+P3	595	Östergötland
+P3	596	Östergötland
+P3	597	Östergötland
+P3	598	Kalmar
+P3	599	Östergötland
+P3	600	Östergötland
+P3	601	Östergötland
+P3	602	Östergötland
+P3	603	Östergötland
+P3	604	Östergötland
+P3	605	Östergötland
+P3	606	Östergötland
+P3	607	Östergötland
+P3	608	Östergötland
+P3	609	Östergötland
+P3	613	Södermanland
+P3	614	Östergötland
+P3	615	Östergötland
+P3	616	Östergötland
+P3	617	Östergötland
+P3	619	Södermanland
+P3	620	Gotland
+P3	621	Gotland
+P3	622	Gotland
+P3	623	Gotland
+P3	624	Gotland
+P3	630	Södermanland
+P3	631	Södermanland
+P3	632	Södermanland
+P3	633	Södermanland
+P3	634	Södermanland
+P3	635	Södermanland
+P3	638	Södermanland
+P3	641	Södermanland
+P3	642	Södermanland
+P3	644	Södermanland
+P3	645	Södermanland
+P3	646	Södermanland
+P3	647	Södermanland
+P3	648	Södermanland
+P3	649	Södermanland
+P3	650	Värmland
+P3	651	Värmland
+P3	652	Värmland
+P3	653	Värmland
+P3	654	Värmland
+P3	655	Värmland
+P3	656	Värmland
+P3	658	Värmland
+P3	659	Värmland
+P3	661	Värmland
+P3	663	Värmland
+P3	664	Värmland
+P3	665	Värmland
+P3	667	Värmland
+P3	668	Västra Götaland
+P3	669	Värmland
+P3	670	Värmland
+P3	671	Värmland
+P3	672	Värmland
+P3	673	Värmland
+P3	680	Värmland
+P3	681	Värmland
+P3	682	Värmland
+P3	683	Värmland
+P3	684	Värmland
+P3	685	Värmland
+P3	686	Värmland
+P3	688	Värmland
+P3	690	Örebro
+P3	691	Örebro
+P3	692	Örebro
+P3	693	Örebro
+P3	694	Örebro
+P3	695	Örebro
+P3	696	Örebro
+P3	697	Örebro
+P3	700	Örebro
+P3	701	Örebro
+P3	702	Örebro
+P3	703	Örebro
+P3	705	Örebro
+P3	708	Örebro
+P3	709	Örebro
+P3	710	Västmanland
+P3	711	Örebro
+P3	712	Örebro
+P3	713	Örebro
+P3	714	Örebro
+P3	715	Örebro
+P3	716	Örebro
+P3	718	Örebro
+P3	719	Örebro
+P3	720	Västmanland
+P3	721	Västmanland
+P3	722	Västmanland
+P3	723	Västmanland
+P3	724	Västmanland
+P3	725	Västmanland
+P3	726	Västmanland
+P3	728	Västmanland
+P3	730	Västmanland
+P3	731	Västmanland
+P3	732	Västmanland
+P3	733	Västmanland
+P3	734	Västmanland
+P3	735	Västmanland
+P3	736	Västmanland
+P3	737	Västmanland
+P3	738	Västmanland
+P3	739	Västmanland
+P3	741	Uppsala
+P3	742	Uppsala
+P3	743	Uppsala
+P3	745	Uppsala
+P3	746	Uppsala
+P3	747	Uppsala
+P3	748	Uppsala
+P3	750	Uppsala
+P3	751	Uppsala
+P3	752	Uppsala
+P3	753	Uppsala
+P3	754	Uppsala
+P3	755	Uppsala
+P3	756	Uppsala
+P3	757	Uppsala
+P3	758	Uppsala
+P3	759	Uppsala
+P3	761	Stockholm
+P3	763	Stockholm
+P3	764	Stockholm
+P3	770	Dalarna
+P3	771	Dalarna
+P3	775	Dalarna
+P3	776	Dalarna
+P3	777	Dalarna
+P3	780	Dalarna
+P3	781	Dalarna
+P3	782	Dalarna
+P3	783	Dalarna
+P3	784	Dalarna
+P3	785	Dalarna
+P3	786	Dalarna
+P3	791	Dalarna
+P3	792	Dalarna
+P3	793	Dalarna
+P3	794	Dalarna
+P3	795	Dalarna
+P3	796	Dalarna
+P3	797	Dalarna
+P3	800	Gävleborg
+P3	801	Gävleborg
+P3	802	Gävleborg
+P3	803	Gävleborg
+P3	804	Gävleborg
+P3	805	Gävleborg
+P3	806	Gävleborg
+P3	808	Gävleborg
+P3	811	Gävleborg
+P3	812	Gävleborg
+P3	813	Gävleborg
+P3	815	Uppsala
+P3	816	Gävleborg
+P3	817	Gävleborg
+P3	818	Gävleborg
+P3	821	Gävleborg
+P3	822	Gävleborg
+P3	823	Gävleborg
+P3	824	Gävleborg
+P3	825	Gävleborg
+P3	826	Gävleborg
+P3	828	Gävleborg
+P3	829	Gävleborg
+P3	831	Jämtland
+P3	832	Jämtland
+P3	834	Jämtland
+P3	835	Jämtland
+P3	836	Jämtland
+P3	837	Jämtland
+P3	838	Jämtland
+P3	839	Jämtland
+P3	842	Jämtland
+P3	843	Jämtland
+P3	844	Jämtland
+P3	845	Jämtland
+P3	846	Jämtland
+P3	850	Västernorrland
+P3	851	Västernorrland
+P3	852	Västernorrland
+P3	853	Västernorrland
+P3	854	Västernorrland
+P3	855	Västernorrland
+P3	856	Västernorrland
+P3	857	Västernorrland
+P3	858	Västernorrland
+P3	859	Västernorrland
+P3	861	Västernorrland
+P3	862	Västernorrland
+P3	863	Västernorrland
+P3	864	Västernorrland
+P3	865	Västernorrland
+P3	870	Västernorrland
+P3	871	Västernorrland
+P3	872	Västernorrland
+P3	873	Västernorrland
+P3	881	Västernorrland
+P3	882	Västernorrland
+P3	891	Västernorrland
+P3	892	Västernorrland
+P3	893	Västernorrland
+P3	894	Västernorrland
+P3	896	Västernorrland
+P3	897	Västernorrland
+P3	900	Västerbotten
+P3	901	Västerbotten
+P3	903	Västerbotten
+P3	904	Västerbotten
+P3	905	Västerbotten
+P3	906	Västerbotten
+P3	907	Västerbotten
+P3	908	Västerbotten
+P3	910	Västerbotten
+P3	911	Västerbotten
+P3	912	Västerbotten
+P3	913	Västerbotten
+P3	914	Västerbotten
+P3	915	Västerbotten
+P3	916	Västerbotten
+P3	917	Västerbotten
+P3	918	Västerbotten
+P3	919	Västerbotten
+P3	920	Västerbotten
+P3	921	Västerbotten
+P3	922	Västerbotten
+P3	923	Västerbotten
+P3	924	Västerbotten
+P3	925	Västerbotten
+P3	931	Västerbotten
+P3	932	Västerbotten
+P3	933	Norrbotten
+P3	934	Västerbotten
+P3	935	Västerbotten
+P3	936	Västerbotten
+P3	937	Västerbotten
+P3	938	Norrbotten
+P3	939	Västerbotten
+P3	941	Norrbotten
+P3	942	Norrbotten
+P3	943	Norrbotten
+P3	944	Norrbotten
+P3	945	Norrbotten
+P3	946	Norrbotten
+P3	950	Norrbotten
+P3	952	Norrbotten
+P3	953	Norrbotten
+P3	954	Norrbotten
+P3	955	Norrbotten
+P3	956	Norrbotten
+P3	957	Norrbotten
+P3	960	Norrbotten
+P3	961	Norrbotten
+P3	962	Norrbotten
+P3	971	Norrbotten
+P3	972	Norrbotten
+P3	973	Norrbotten
+P3	974	Norrbotten
+P3	975	Norrbotten
+P3	976	Norrbotten
+P3	977	Norrbotten
+P3	978	Norrbotten
+P3	980	Norrbotten
+P3	981	Norrbotten
+P3	982	Norrbotten
+P3	983	Norrbotten
+P3	984	Norrbotten
+P3	985	Norrbotten
+P3	986	Norrbotten
+P5	26602	Skåne
+P5	26607	Skåne
+P5	26620	Skåne
+P5	26621	Skåne
+P5	26631	Skåne
+P5	26632	Skåne
+P5	26633	Skåne
+P5	26634	Skåne
+P5	26635	Skåne
+P5	26651	Skåne
+P5	26652	Skåne
+P5	26653	Skåne
+P5	26654	Skåne
+P5	26655	Skåne
+P5	26675	Skåne
+P5	26691	Skåne
+P5	26692	Skåne
+P5	26693	Skåne
+P5	26694	Skåne
+P5	26695	Halland
+P5	26697	Skåne
+P5	26698	Skåne
+P5	28010	Skåne
+P5	28020	Skåne
+P5	28022	Skåne
+P5	28023	Skåne
+P5	28040	Halland
+P5	28060	Skåne
+P5	28063	Skåne
+P5	28064	Skåne
+P5	28070	Skåne
+P5	28072	Skåne
+P5	28601	Skåne
+P5	28620	Skåne
+P5	28621	Skåne
+P5	28622	Skåne
+P5	28631	Skåne
+P5	28632	Skåne
+P5	28633	Skåne
+P5	28634	Skåne
+P5	28635	Skåne
+P5	28636	Skåne
+P5	28637	Skåne
+P5	28638	Skåne
+P5	28672	Skåne
+P5	28673	Halland
+P5	28674	Skåne
+P5	28675	Halland
+P5	28680	Skåne
+P5	28685	Skåne
+P5	28691	Skåne
+P5	28692	Skåne
+P5	28695	Skåne
+P5	29010	Skåne
+P5	29011	Skåne
+P5	29030	Skåne
+P5	29031	Skåne
+P5	29032	Skåne
+P5	29033	Skåne
+P5	29034	Skåne
+P5	29037	Skåne
+P5	29038	Skåne
+P5	29050	Skåne
+P5	29051	Skåne
+P5	29060	Blekinge
+P5	29062	Skåne
+P5	29300	Blekinge
+P5	29302	Blekinge
+P5	29320	Blekinge
+P5	29321	Blekinge
+P5	29322	Blekinge
+P5	29323	Blekinge
+P5	29324	Blekinge
+P5	29331	Blekinge
+P5	29332	Blekinge
+P5	29333	Blekinge
+P5	29334	Blekinge
+P5	29335	Blekinge
+P5	29336	Blekinge
+P5	29337	Blekinge
+P5	29338	Blekinge
+P5	29339	Blekinge
+P5	29340	Blekinge
+P5	29341	Blekinge
+P5	29342	Blekinge
+P5	29372	Skåne
+P5	29373	Blekinge
+P5	29374	Blekinge
+P5	29380	Blekinge
+P5	29391	Blekinge
+P5	29392	Skåne
+P5	29393	Blekinge
+P5	29394	Blekinge
+P5	29395	Skåne
+P5	33010	Jönköping
+P5	33012	Jönköping
+P5	33015	Jönköping
+P5	33017	Kronoberg
+P5	33018	Jönköping
+P5	33021	Jönköping
+P5	33026	Jönköping
+P5	33027	Västra Götaland
+P5	33031	Jönköping
+P5	33033	Jönköping
+P5	33101	Jönköping
+P5	33102	Jönköping
+P5	33103	Jönköping
+P5	33104	Kronoberg
+P5	33120	Jönköping
+P5	33121	Jönköping
+P5	33122	Jönköping
+P5	33123	Jönköping
+P5	33124	Jönköping
+P5	33125	Jönköping
+P5	33126	Jönköping
+P5	33127	Jönköping
+P5	33129	Jönköping
+P5	33130	Jönköping
+P5	33131	Jönköping
+P5	33132	Jönköping
+P5	33133	Jönköping
+P5	33134	Jönköping
+P5	33135	Jönköping
+P5	33136	Jönköping
+P5	33137	Jönköping
+P5	33140	Jönköping
+P5	33141	Jönköping
+P5	33142	Jönköping
+P5	33143	Jönköping
+P5	33144	Jönköping
+P5	33150	Jönköping
+P5	33151	Jönköping
+P5	33152	Jönköping
+P5	33153	Jönköping
+P5	33154	Jönköping
+P5	33155	Jönköping
+P5	33156	Jönköping
+P5	33171	Jönköping
+P5	33172	Jönköping
+P5	33173	Jönköping
+P5	33174	Jönköping
+P5	33176	Kronoberg
+P5	33177	Kronoberg
+P5	33179	Jönköping
+P5	33181	Jönköping
+P5	33182	Jönköping
+P5	33183	Jönköping
+P5	33184	Jönköping
+P5	33185	Jönköping
+P5	33191	Jönköping
+P5	33192	Jönköping
+P5	33193	Jönköping
+P5	33194	Jönköping
+P5	33195	Jönköping
+P5	33196	Jönköping
+P5	33197	Jönköping
+P5	33198	Jönköping
+P5	33301	Jönköping
+P5	33302	Jönköping
+P5	33303	Jönköping
+P5	33304	Jönköping
+P5	33320	Jönköping
+P5	33321	Jönköping
+P5	33322	Jönköping
+P5	33323	Jönköping
+P5	33324	Jönköping
+P5	33328	Jönköping
+P5	33330	Jönköping
+P5	33331	Jönköping
+P5	33332	Jönköping
+P5	33333	Jönköping
+P5	33371	Jönköping
+P5	33372	Jönköping
+P5	33373	Jönköping
+P5	33374	Jönköping
+P5	33375	Jönköping
+P5	33376	Jönköping
+P5	33377	Jönköping
+P5	33378	Jönköping
+P5	33391	Jönköping
+P5	33392	Jönköping
+P5	33393	Halland
+P5	33501	Jönköping
+P5	33503	Västra Götaland
+P5	33504	Jönköping
+P5	33520	Jönköping
+P5	33521	Jönköping
+P5	33522	Jönköping
+P5	33523	Jönköping
+P5	33524	Jönköping
+P5	33525	Jönköping
+P5	33528	Jönköping
+P5	33530	Jönköping
+P5	33531	Jönköping
+P5	33532	Jönköping
+P5	33533	Jönköping
+P5	33571	Västra Götaland
+P5	33572	Västra Götaland
+P5	33573	Jönköping
+P5	33574	Jönköping
+P5	33580	Jönköping
+P5	33591	Jönköping
+P5	33592	Jönköping
+P5	33593	Jönköping
+P5	33594	Jönköping
+P5	33595	Jönköping
+P5	33596	Jönköping
+P5	34010	Halland
+P5	34012	Kronoberg
+P5	34013	Kronoberg
+P5	34014	Kronoberg
+P5	34015	Kronoberg
+P5	34030	Kronoberg
+P5	34032	Kronoberg
+P5	34036	Kronoberg
+P5	34037	Kronoberg
+P5	34101	Kronoberg
+P5	34102	Kronoberg
+P5	34104	Kronoberg
+P5	34105	Kronoberg
+P5	34106	Kronoberg
+P5	34107	Kronoberg
+P5	34108	Kronoberg
+P5	34109	Kronoberg
+P5	34110	Kronoberg
+P5	34111	Kronoberg
+P5	34112	Kronoberg
+P5	34114	Kronoberg
+P5	34116	Kronoberg
+P5	34117	Kronoberg
+P5	34118	Kronoberg
+P5	34120	Kronoberg
+P5	34121	Kronoberg
+P5	34122	Kronoberg
+P5	34123	Kronoberg
+P5	34124	Kronoberg
+P5	34125	Kronoberg
+P5	34126	Kronoberg
+P5	34130	Kronoberg
+P5	34131	Kronoberg
+P5	34132	Kronoberg
+P5	34133	Kronoberg
+P5	34134	Kronoberg
+P5	34135	Kronoberg
+P5	34136	Kronoberg
+P5	34137	Kronoberg
+P5	34138	Kronoberg
+P5	34139	Kronoberg
+P5	34140	Kronoberg
+P5	34141	Kronoberg
+P5	34142	Kronoberg
+P5	34143	Kronoberg
+P5	34144	Kronoberg
+P5	34150	Kronoberg
+P5	34151	Kronoberg
+P5	34152	Kronoberg
+P5	34155	Kronoberg
+P5	34160	Kronoberg
+P5	34170	Kronoberg
+P5	34171	Halland
+P5	34172	Halland
+P5	34173	Halland
+P5	34174	Kronoberg
+P5	34175	Kronoberg
+P5	34176	Kronoberg
+P5	34177	Kronoberg
+P5	34180	Kronoberg
+P5	34181	Kronoberg
+P5	34182	Kronoberg
+P5	34183	Kronoberg
+P5	34184	Kronoberg
+P5	34185	Kronoberg
+P5	34191	Kronoberg
+P5	34193	Kronoberg
+P5	34194	Kronoberg
+P5	34195	Kronoberg
+P5	34196	Kronoberg
+P5	36010	Blekinge
+P5	36013	Kronoberg
+P5	36014	Kronoberg
+P5	36023	Kalmar
+P5	36024	Kronoberg
+P5	36030	Kronoberg
+P5	36032	Kronoberg
+P5	36040	Kronoberg
+P5	36042	Kronoberg
+P5	36043	Kronoberg
+P5	36044	Kronoberg
+P5	36047	Kronoberg
+P5	36050	Kronoberg
+P5	36051	Kronoberg
+P5	36052	Kalmar
+P5	36053	Kalmar
+P5	36060	Kalmar
+P5	36065	Kalmar
+P5	36070	Kronoberg
+P5	36071	Kronoberg
+P5	36072	Kronoberg
+P5	36073	Kronoberg
+P5	36074	Kronoberg
+P5	36075	Kronoberg
+P5	36076	Kronoberg
+P5	36077	Kalmar
+P5	36200	Kronoberg
+P5	36201	Kronoberg
+P5	36220	Kronoberg
+P5	36221	Kronoberg
+P5	36222	Kronoberg
+P5	36223	Kronoberg
+P5	36230	Kronoberg
+P5	36231	Kronoberg
+P5	36232	Kronoberg
+P5	36240	Kronoberg
+P5	36250	Kronoberg
+P5	36251	Kronoberg
+P5	36252	Kronoberg
+P5	36253	Kronoberg
+P5	36254	Kronoberg
+P5	36256	Blekinge
+P5	36257	Blekinge
+P5	36258	Kronoberg
+P5	36291	Kronoberg
+P5	36292	Kronoberg
+P5	36293	Kronoberg
+P5	36294	Kronoberg
+P5	36295	Kronoberg
+P5	36296	Blekinge
+P5	36297	Kronoberg
+P5	36298	Kalmar
+P5	36403	Kronoberg
+P5	36404	Kronoberg
+P5	36421	Kronoberg
+P5	36430	Kronoberg
+P5	36431	Kronoberg
+P5	36433	Kronoberg
+P5	36441	Kronoberg
+P5	36442	Kronoberg
+P5	36443	Kronoberg
+P5	36444	Kronoberg
+P5	36445	Kronoberg
+P5	36491	Kronoberg
+P5	36492	Kronoberg
+P5	36493	Kronoberg
+P5	36495	Kronoberg
+P5	36496	Kronoberg
+P5	36497	Kalmar
+P5	36531	Kronoberg
+P5	36532	Kronoberg
+P5	36533	Kronoberg
+P5	36541	Kronoberg
+P5	36542	Kronoberg
+P5	36543	Kalmar
+P5	36544	Kalmar
+P5	36591	Kronoberg
+P5	36592	Kronoberg
+P5	36593	Kronoberg
+P5	36594	Kalmar
+P5	42700	Halland
+P5	42720	Västra Götaland
+P5	42721	Västra Götaland
+P5	42722	Västra Götaland
+P5	42723	Västra Götaland
+P5	42724	Västra Götaland
+P5	42734	Västra Götaland
+P5	42735	Västra Götaland
+P5	42736	Västra Götaland
+P5	42737	Västra Götaland
+P5	42738	Västra Götaland
+P5	42739	Västra Götaland
+P5	42740	Västra Götaland
+P5	42741	Västra Götaland
+P5	42742	Västra Götaland
+P5	42750	Halland
+P5	42751	Västra Götaland
+P5	43010	Halland
+P5	43016	Halland
+P5	43017	Halland
+P5	43020	Halland
+P5	43022	Halland
+P5	43024	Halland
+P5	43025	Halland
+P5	43030	Halland
+P5	43031	Halland
+P5	43033	Västra Götaland
+P5	43063	Västra Götaland
+P5	43064	Västra Götaland
+P5	43065	Västra Götaland
+P5	43080	Västra Götaland
+P5	43081	Västra Götaland
+P5	43082	Västra Götaland
+P5	43083	Västra Götaland
+P5	43084	Västra Götaland
+P5	43085	Västra Götaland
+P5	43090	Västra Götaland
+P5	43092	Västra Götaland
+P5	43093	Västra Götaland
+P5	43094	Västra Götaland
+P5	43095	Västra Götaland
+P5	43096	Västra Götaland
+P5	43097	Västra Götaland
+P5	43900	Halland
+P5	43903	Västra Götaland
+P5	43905	Halland
+P5	43908	Halland
+P5	43920	Halland
+P5	43921	Halland
+P5	43922	Halland
+P5	43923	Halland
+P5	43924	Halland
+P5	43925	Halland
+P5	43926	Halland
+P5	43930	Halland
+P5	43931	Halland
+P5	43932	Halland
+P5	43933	Halland
+P5	43934	Halland
+P5	43935	Halland
+P5	43936	Halland
+P5	43937	Halland
+P5	43951	Halland
+P5	43952	Halland
+P5	43953	Halland
+P5	43954	Halland
+P5	43955	Halland
+P5	43961	Halland
+P5	43962	Halland
+P5	43963	Halland
+P5	43964	Halland
+P5	43965	Halland
+P5	43971	Västra Götaland
+P5	43972	Västra Götaland
+P5	43973	Västra Götaland
+P5	43974	Västra Götaland
+P5	43975	Västra Götaland
+P5	43991	Halland
+P5	43992	Halland
+P5	43993	Halland
+P5	43994	Halland
+P5	51900	Västra Götaland
+P5	51920	Västra Götaland
+P5	51921	Västra Götaland
+P5	51930	Västra Götaland
+P5	51931	Västra Götaland
+P5	51981	Västra Götaland
+P5	51990	Västra Götaland
+P5	51991	Västra Götaland
+P5	51992	Västra Götaland
+P5	51993	Halland
+P5	51994	Västra Götaland
+P5	51995	Västra Götaland
+P5	51996	Västra Götaland
+P5	51997	Västra Götaland
+P5	54800	Västra Götaland
+P5	54802	Västra Götaland
+P5	54820	Västra Götaland
+P5	54821	Västra Götaland
+P5	54822	Västra Götaland
+P5	54831	Västra Götaland
+P5	54832	Västra Götaland
+P5	54873	Västra Götaland
+P5	54874	Örebro
+P5	54891	Västra Götaland
+P5	54892	Västra Götaland
+P5	54893	Västra Götaland
+P5	56013	Jönköping
+P5	56025	Västra Götaland
+P5	56027	Jönköping
+P5	56028	Jönköping
+P5	56034	Jönköping
+P5	56042	Västra Götaland
+P5	56501	Jönköping
+P5	56518	Jönköping
+P5	56520	Jönköping
+P5	56521	Jönköping
+P5	56522	Jönköping
+P5	56523	Jönköping
+P5	56524	Jönköping
+P5	56525	Jönköping
+P5	56528	Jönköping
+P5	56529	Jönköping
+P5	56531	Jönköping
+P5	56532	Jönköping
+P5	56533	Jönköping
+P5	56534	Jönköping
+P5	56576	Västra Götaland
+P5	56591	Jönköping
+P5	56592	Jönköping
+P5	56593	Jönköping
+P5	56594	Västra Götaland
+P5	56596	Västra Götaland
+P5	56597	Västra Götaland
+P5	57001	Jönköping
+P5	57002	Jönköping
+P5	57003	Jönköping
+P5	57010	Kronoberg
+P5	57012	Kronoberg
+P5	57013	Jönköping
+P5	57015	Jönköping
+P5	57016	Kalmar
+P5	57019	Jönköping
+P5	57021	Jönköping
+P5	57023	Jönköping
+P5	57030	Kalmar
+P5	57031	Jönköping
+P5	57032	Jönköping
+P5	57033	Jönköping
+P5	57034	Jönköping
+P5	57060	Östergötland
+P5	57072	Kalmar
+P5	57075	Kalmar
+P5	57076	Kalmar
+P5	57080	Kalmar
+P5	57081	Kalmar
+P5	57082	Kalmar
+P5	57083	Kalmar
+P5	57084	Kalmar
+P5	57090	Kalmar
+P5	57091	Kalmar
+P5	57400	Jönköping
+P5	57402	Jönköping
+P5	57403	Kronoberg
+P5	57420	Jönköping
+P5	57421	Jönköping
+P5	57422	Jönköping
+P5	57423	Jönköping
+P5	57428	Jönköping
+P5	57431	Jönköping
+P5	57432	Jönköping
+P5	57433	Jönköping
+P5	57434	Jönköping
+P5	57435	Jönköping
+P5	57436	Jönköping
+P5	57437	Jönköping
+P5	57438	Jönköping
+P5	57439	Jönköping
+P5	57440	Jönköping
+P5	57441	Jönköping
+P5	57442	Kronoberg
+P5	57443	Jönköping
+P5	57450	Jönköping
+P5	57453	Jönköping
+P5	57454	Jönköping
+P5	57455	Jönköping
+P5	57471	Jönköping
+P5	57472	Kronoberg
+P5	57473	Kronoberg
+P5	57474	Jönköping
+P5	57475	Kronoberg
+P5	57476	Kronoberg
+P5	57480	Jönköping
+P5	57481	Jönköping
+P5	57485	Jönköping
+P5	57491	Jönköping
+P5	57492	Jönköping
+P5	57493	Jönköping
+P5	57494	Jönköping
+P5	57495	Jönköping
+P5	57496	Jönköping
+P5	57497	Jönköping
+P5	57498	Jönköping
+P5	57701	Kalmar
+P5	57702	Kalmar
+P5	57703	Kalmar
+P5	57704	Kalmar
+P5	57705	Kalmar
+P5	57720	Kalmar
+P5	57721	Kalmar
+P5	57722	Kalmar
+P5	57723	Kalmar
+P5	57724	Kalmar
+P5	57725	Kalmar
+P5	57726	Kalmar
+P5	57730	Kalmar
+P5	57731	Kalmar
+P5	57732	Kalmar
+P5	57733	Kalmar
+P5	57734	Kalmar
+P5	57735	Kalmar
+P5	57736	Kalmar
+P5	57737	Kalmar
+P5	57738	Kalmar
+P5	57739	Kalmar
+P5	57750	Kalmar
+P5	57751	Kalmar
+P5	57771	Kalmar
+P5	57772	Kalmar
+P5	57773	Kalmar
+P5	57774	Kalmar
+P5	57775	Kalmar
+P5	57776	Kalmar
+P5	57777	Kalmar
+P5	57780	Kalmar
+P5	57790	Kalmar
+P5	57791	Kalmar
+P5	57792	Kalmar
+P5	57793	Kalmar
+P5	57794	Kalmar
+P5	57795	Kalmar
+P5	57796	Kalmar
+P5	57797	Kalmar
+P5	57798	Kalmar
+P5	57799	Jönköping
+P5	59010	Östergötland
+P5	59011	Östergötland
+P5	59012	Östergötland
+P5	59013	Östergötland
+P5	59014	Östergötland
+P5	59015	Östergötland
+P5	59016	Östergötland
+P5	59017	Östergötland
+P5	59018	Östergötland
+P5	59019	Östergötland
+P5	59020	Östergötland
+P5	59021	Östergötland
+P5	59023	Östergötland
+P5	59030	Östergötland
+P5	59031	Östergötland
+P5	59032	Östergötland
+P5	59033	Östergötland
+P5	59034	Östergötland
+P5	59036	Östergötland
+P5	59037	Östergötland
+P5	59038	Östergötland
+P5	59039	Östergötland
+P5	59040	Östergötland
+P5	59041	Kalmar
+P5	59042	Kalmar
+P5	59043	Kalmar
+P5	59044	Kalmar
+P5	59045	Kalmar
+P5	59046	Kalmar
+P5	59047	Östergötland
+P5	59048	Östergötland
+P5	59049	Östergötland
+P5	59050	Östergötland
+P5	59051	Östergötland
+P5	59052	Östergötland
+P5	59053	Östergötland
+P5	59054	Östergötland
+P5	59055	Östergötland
+P5	59062	Östergötland
+P5	59069	Östergötland
+P5	59070	Östergötland
+P5	59071	Östergötland
+P5	59072	Östergötland
+P5	59073	Östergötland
+P5	59074	Östergötland
+P5	59075	Östergötland
+P5	59076	Östergötland
+P5	59077	Östergötland
+P5	59078	Östergötland
+P5	59079	Östergötland
+P5	59080	Kalmar
+P5	59081	Kalmar
+P5	59083	Kalmar
+P5	59090	Kalmar
+P5	59091	Kalmar
+P5	59092	Kalmar
+P5	59093	Kalmar
+P5	59094	Kalmar
+P5	59095	Kalmar
+P5	59096	Kalmar
+P5	59098	Kalmar
+P5	61010	Örebro
+P5	61011	Östergötland
+P5	61012	Östergötland
+P5	61013	Östergötland
+P5	61014	Östergötland
+P5	61020	Östergötland
+P5	61021	Östergötland
+P5	61024	Östergötland
+P5	61025	Östergötland
+P5	61026	Östergötland
+P5	61027	Östergötland
+P5	61028	Östergötland
+P5	61029	Östergötland
+P5	61030	Östergötland
+P5	61031	Östergötland
+P5	61032	Östergötland
+P5	61033	Östergötland
+P5	61040	Östergötland
+P5	61041	Östergötland
+P5	61042	Östergötland
+P5	61050	Östergötland
+P5	61053	Södermanland
+P5	61054	Södermanland
+P5	61055	Södermanland
+P5	61056	Södermanland
+P5	61060	Södermanland
+P5	61070	Södermanland
+P5	61071	Södermanland
+P5	61072	Södermanland
+P5	61073	Södermanland
+P5	61074	Södermanland
+P5	61075	Södermanland
+P5	61100	Södermanland
+P5	61101	Södermanland
+P5	61102	Södermanland
+P5	61103	Södermanland
+P5	61104	Södermanland
+P5	61105	Södermanland
+P5	61107	Södermanland
+P5	61108	Södermanland
+P5	61110	Södermanland
+P5	61111	Östergötland
+P5	61112	Södermanland
+P5	61114	Södermanland
+P5	61115	Södermanland
+P5	61116	Södermanland
+P5	61120	Södermanland
+P5	61122	Södermanland
+P5	61123	Södermanland
+P5	61124	Södermanland
+P5	61125	Södermanland
+P5	61126	Södermanland
+P5	61127	Södermanland
+P5	61129	Södermanland
+P5	61130	Södermanland
+P5	61131	Södermanland
+P5	61132	Södermanland
+P5	61133	Södermanland
+P5	61134	Södermanland
+P5	61135	Södermanland
+P5	61136	Södermanland
+P5	61137	Södermanland
+P5	61138	Södermanland
+P5	61139	Södermanland
+P5	61144	Södermanland
+P5	61145	Södermanland
+P5	61146	Södermanland
+P5	61147	Södermanland
+P5	61150	Södermanland
+P5	61155	Södermanland
+P5	61156	Södermanland
+P5	61157	Södermanland
+P5	61160	Södermanland
+P5	61161	Södermanland
+P5	61162	Södermanland
+P5	61163	Södermanland
+P5	61164	Södermanland
+P5	61165	Södermanland
+P5	61166	Södermanland
+P5	61167	Södermanland
+P5	61168	Södermanland
+P5	61170	Östergötland
+P5	61172	Södermanland
+P5	61173	Södermanland
+P5	61174	Södermanland
+P5	61175	Södermanland
+P5	61176	Södermanland
+P5	61179	Södermanland
+P5	61180	Södermanland
+P5	61181	Södermanland
+P5	61182	Södermanland
+P5	61183	Södermanland
+P5	61184	Södermanland
+P5	61185	Södermanland
+P5	61186	Södermanland
+P5	61188	Södermanland
+P5	61189	Södermanland
+P5	61190	Södermanland
+P5	61191	Södermanland
+P5	61192	Södermanland
+P5	61193	Södermanland
+P5	61194	Södermanland
+P5	61195	Södermanland
+P5	61196	Östergötland
+P5	61197	Södermanland
+P5	61198	Södermanland
+P5	61199	Södermanland
+P5	61201	Östergötland
+P5	61202	Östergötland
+P5	61203	Östergötland
+P5	61220	Östergötland
+P5	61221	Östergötland
+P5	61222	Östergötland
+P5	61223	Östergötland
+P5	61224	Östergötland
+P5	61225	Östergötland
+P5	61230	Östergötland
+P5	61231	Östergötland
+P5	61232	Östergötland
+P5	61233	Östergötland
+P5	61234	Östergötland
+P5	61235	Östergötland
+P5	61236	Östergötland
+P5	61237	Östergötland
+P5	61238	Östergötland
+P5	61240	Östergötland
+P5	61241	Östergötland
+P5	61242	Östergötland
+P5	61243	Östergötland
+P5	61244	Östergötland
+P5	61245	Östergötland
+P5	61246	Östergötland
+P5	61247	Östergötland
+P5	61271	Östergötland
+P5	61272	Östergötland
+P5	61273	Örebro
+P5	61274	Östergötland
+P5	61275	Östergötland
+P5	61276	Östergötland
+P5	61280	Östergötland
+P5	61281	Östergötland
+P5	61282	Östergötland
+P5	61283	Östergötland
+P5	61291	Östergötland
+P5	61292	Östergötland
+P5	61293	Östergötland
+P5	61294	Östergötland
+P5	61295	Östergötland
+P5	61296	Östergötland
+P5	61800	Östergötland
+P5	61801	Östergötland
+P5	61820	Östergötland
+P5	61821	Östergötland
+P5	61822	Östergötland
+P5	61823	Östergötland
+P5	61830	Östergötland
+P5	61831	Östergötland
+P5	61832	Östergötland
+P5	61833	Östergötland
+P5	61834	Östergötland
+P5	61835	Östergötland
+P5	61892	Östergötland
+P5	61893	Östergötland
+P5	61895	Södermanland
+P5	64010	Örebro
+P5	64020	Södermanland
+P5	64023	Södermanland
+P5	64024	Södermanland
+P5	64025	Södermanland
+P5	64030	Södermanland
+P5	64031	Södermanland
+P5	64032	Södermanland
+P5	64033	Södermanland
+P5	64034	Södermanland
+P5	64040	Södermanland
+P5	64043	Södermanland
+P5	64045	Västmanland
+P5	64050	Södermanland
+P5	64051	Södermanland
+P5	64060	Södermanland
+P5	64061	Södermanland
+P5	64301	Södermanland
+P5	64306	Södermanland
+P5	64320	Södermanland
+P5	64321	Södermanland
+P5	64322	Södermanland
+P5	64330	Södermanland
+P5	64331	Södermanland
+P5	64332	Södermanland
+P5	64333	Södermanland
+P5	64360	Södermanland
+P5	64362	Örebro
+P5	64380	Södermanland
+P5	64391	Södermanland
+P5	64392	Södermanland
+P5	64393	Södermanland
+P5	64394	Södermanland
+P5	64395	Södermanland
+P5	64396	Södermanland
+P5	64397	Södermanland
+P5	64398	Södermanland
+P5	64399	Örebro
+P5	66010	Västra Götaland
+P5	66011	Västra Götaland
+P5	66040	Värmland
+P5	66050	Värmland
+P5	66052	Värmland
+P5	66057	Värmland
+P5	66060	Värmland
+P5	66200	Västra Götaland
+P5	66203	Värmland
+P5	66220	Västra Götaland
+P5	66221	Västra Götaland
+P5	66222	Västra Götaland
+P5	66223	Västra Götaland
+P5	66224	Västra Götaland
+P5	66227	Västra Götaland
+P5	66230	Västra Götaland
+P5	66231	Västra Götaland
+P5	66232	Västra Götaland
+P5	66233	Västra Götaland
+P5	66234	Västra Götaland
+P5	66235	Västra Götaland
+P5	66236	Västra Götaland
+P5	66237	Västra Götaland
+P5	66250	Värmland
+P5	66291	Västra Götaland
+P5	66292	Västra Götaland
+P5	66295	Västra Götaland
+P5	66296	Värmland
+P5	66297	Västra Götaland
+P5	66298	Västra Götaland
+P5	66600	Västra Götaland
+P5	66601	Västra Götaland
+P5	66620	Västra Götaland
+P5	66621	Västra Götaland
+P5	66622	Västra Götaland
+P5	66623	Västra Götaland
+P5	66624	Västra Götaland
+P5	66625	Västra Götaland
+P5	66630	Västra Götaland
+P5	66631	Västra Götaland
+P5	66632	Västra Götaland
+P5	66640	Västra Götaland
+P5	66641	Västra Götaland
+P5	66691	Västra Götaland
+P5	66692	Västra Götaland
+P5	66693	Värmland
+P5	66694	Västra Götaland
+P5	66695	Västra Götaland
+P5	74010	Uppsala
+P5	74011	Uppsala
+P5	74012	Uppsala
+P5	74020	Uppsala
+P5	74021	Uppsala
+P5	74022	Uppsala
+P5	74030	Uppsala
+P5	74044	Uppsala
+P5	74045	Uppsala
+P5	74046	Uppsala
+P5	74047	Uppsala
+P5	74048	Uppsala
+P5	74071	Uppsala
+P5	74081	Uppsala
+P5	74082	Uppsala
+P5	74083	Västmanland
+P5	74401	Uppsala
+P5	74402	Uppsala
+P5	74419	Västmanland
+P5	74420	Västmanland
+P5	74421	Uppsala
+P5	74431	Uppsala
+P5	74432	Uppsala
+P5	74450	Uppsala
+P5	74451	Uppsala
+P5	74481	Västmanland
+P5	74482	Västmanland
+P5	74488	Uppsala
+P5	74491	Uppsala
+P5	74492	Uppsala
+P5	74493	Uppsala
+P5	74494	Uppsala
+P5	74495	Uppsala
+P5	74496	Uppsala
+P5	74497	Uppsala
+P5	74900	Uppsala
+P5	74906	Uppsala
+P5	74935	Uppsala
+P5	74940	Uppsala
+P5	74941	Uppsala
+P5	74942	Uppsala
+P5	74943	Uppsala
+P5	74944	Uppsala
+P5	74945	Uppsala
+P5	74946	Uppsala
+P5	74947	Uppsala
+P5	74948	Uppsala
+P5	74949	Uppsala
+P5	74950	Uppsala
+P5	74951	Uppsala
+P5	74952	Uppsala
+P5	74959	Uppsala
+P5	74960	Uppsala
+P5	74961	Uppsala
+P5	74962	Uppsala
+P5	74963	Uppsala
+P5	74970	Västmanland
+P5	74971	Västmanland
+P5	74972	Västmanland
+P5	74981	Uppsala
+P5	76010	Stockholm
+P5	76015	Stockholm
+P5	76017	Stockholm
+P5	76018	Stockholm
+P5	76019	Stockholm
+P5	76021	Stockholm
+P5	76031	Uppsala
+P5	76040	Stockholm
+P5	76041	Stockholm
+P5	76042	Stockholm
+P5	76044	Stockholm
+P5	76045	Stockholm
+P5	76049	Stockholm
+P5	76200	Stockholm
+P5	76220	Stockholm
+P5	76221	Stockholm
+P5	76222	Stockholm
+P5	76223	Stockholm
+P5	76231	Stockholm
+P5	76241	Stockholm
+P5	76251	Stockholm
+P5	76261	Stockholm
+P5	76262	Stockholm
+P5	76271	Stockholm
+P5	76291	Stockholm
+P5	76292	Stockholm
+P5	76293	Stockholm
+P5	76294	Stockholm
+P5	76295	Stockholm
+P5	76296	Uppsala
+P5	76297	Uppsala
+P5	76298	Uppsala
+P5	77201	Dalarna
+P5	77220	Dalarna
+P5	77221	Dalarna
+P5	77222	Dalarna
+P5	77230	Dalarna
+P5	77231	Dalarna
+P5	77232	Dalarna
+P5	77240	Dalarna
+P5	77250	Dalarna
+P5	77270	Dalarna
+P5	77280	Dalarna
+P5	77290	Dalarna
+P5	77292	Dalarna
+P5	77294	Örebro
+P5	77401	Dalarna
+P5	77402	Dalarna
+P5	77404	Dalarna
+P5	77420	Dalarna
+P5	77421	Dalarna
+P5	77422	Dalarna
+P5	77423	Dalarna
+P5	77424	Dalarna
+P5	77427	Dalarna
+P5	77429	Dalarna
+P5	77430	Dalarna
+P5	77431	Dalarna
+P5	77432	Dalarna
+P5	77433	Dalarna
+P5	77434	Dalarna
+P5	77435	Dalarna
+P5	77440	Dalarna
+P5	77441	Dalarna
+P5	77460	Dalarna
+P5	77461	Dalarna
+P5	77462	Dalarna
+P5	77463	Dalarna
+P5	77467	Dalarna
+P5	77468	Gävleborg
+P5	77480	Dalarna
+P5	77481	Dalarna
+P5	77482	Dalarna
+P5	77489	Dalarna
+P5	77491	Dalarna
+P5	77492	Dalarna
+P5	77493	Dalarna
+P5	77494	Dalarna
+P5	77497	Dalarna
+P5	77498	Dalarna
+P5	77499	Dalarna
+P5	79015	Dalarna
+P5	79020	Dalarna
+P5	79021	Dalarna
+P5	79022	Dalarna
+P5	79023	Dalarna
+P5	79024	Dalarna
+P5	79025	Dalarna
+P5	79026	Gävleborg
+P5	79031	Dalarna
+P5	79070	Dalarna
+P5	79090	Dalarna
+P5	79091	Dalarna
+P5	81020	Gävleborg
+P5	81021	Gävleborg
+P5	81022	Gävleborg
+P5	81040	Gävleborg
+P5	81064	Uppsala
+P5	81065	Uppsala
+P5	81400	Uppsala
+P5	81401	Uppsala
+P5	81420	Uppsala
+P5	81421	Uppsala
+P5	81422	Uppsala
+P5	81423	Uppsala
+P5	81424	Uppsala
+P5	81425	Uppsala
+P5	81426	Uppsala
+P5	81427	Uppsala
+P5	81430	Uppsala
+P5	81431	Uppsala
+P5	81432	Uppsala
+P5	81440	Uppsala
+P5	81441	Uppsala
+P5	81442	Uppsala
+P5	81470	Uppsala
+P5	81481	Uppsala
+P5	81491	Gävleborg
+P5	81492	Uppsala
+P5	81493	Uppsala
+P5	81494	Uppsala
+P5	81495	Uppsala
+P5	81900	Uppsala
+P5	81911	Uppsala
+P5	81930	Uppsala
+P5	81940	Uppsala
+P5	81961	Uppsala
+P5	81962	Uppsala
+P5	81963	Västerbotten
+P5	81964	Västerbotten
+P5	81965	Västerbotten
+P5	81966	Uppsala
+P5	82010	Gävleborg
+P5	82011	Gävleborg
+P5	82020	Gävleborg
+P5	82021	Gävleborg
+P5	82022	Gävleborg
+P5	82023	Gävleborg
+P5	82026	Gävleborg
+P5	82029	Gävleborg
+P5	82040	Gävleborg
+P5	82041	Gävleborg
+P5	82042	Gävleborg
+P5	82043	Gävleborg
+P5	82046	Jämtland
+P5	82050	Gävleborg
+P5	82051	Gävleborg
+P5	82060	Gävleborg
+P5	82062	Gävleborg
+P5	82064	Gävleborg
+P5	82065	Gävleborg
+P5	82070	Gävleborg
+P5	82071	Gävleborg
+P5	82072	Gävleborg
+P5	82074	Gävleborg
+P5	82075	Gävleborg
+P5	82076	Gävleborg
+P5	82077	Gävleborg
+P5	82078	Gävleborg
+P5	82700	Gävleborg
+P5	82701	Gävleborg
+P5	82702	Gävleborg
+P5	82720	Gävleborg
+P5	82721	Gävleborg
+P5	82722	Gävleborg
+P5	82723	Gävleborg
+P5	82724	Gävleborg
+P5	82725	Gävleborg
+P5	82727	Gävleborg
+P5	82728	Gävleborg
+P5	82730	Gävleborg
+P5	82731	Gävleborg
+P5	82732	Gävleborg
+P5	82733	Gävleborg
+P5	82734	Gävleborg
+P5	82735	Gävleborg
+P5	82740	Gävleborg
+P5	82750	Gävleborg
+P5	82751	Gävleborg
+P5	82752	Gävleborg
+P5	82753	Gävleborg
+P5	82754	Gävleborg
+P5	82760	Gävleborg
+P5	82761	Gävleborg
+P5	82762	Gävleborg
+P5	82763	Gävleborg
+P5	82770	Gävleborg
+P5	82771	Gävleborg
+P5	82772	Gävleborg
+P5	82773	Gävleborg
+P5	82775	Jämtland
+P5	82776	Jämtland
+P5	82780	Gävleborg
+P5	82781	Gävleborg
+P5	82782	Gävleborg
+P5	82791	Gävleborg
+P5	82792	Gävleborg
+P5	82793	Gävleborg
+P5	82794	Gävleborg
+P5	82795	Gävleborg
+P5	83001	Jämtland
+P5	83002	Jämtland
+P5	83004	Jämtland
+P5	83005	Jämtland
+P5	83010	Jämtland
+P5	83012	Jämtland
+P5	83013	Jämtland
+P5	83015	Jämtland
+P5	83019	Jämtland
+P5	83021	Jämtland
+P5	83022	Jämtland
+P5	83023	Jämtland
+P5	83024	Jämtland
+P5	83030	Jämtland
+P5	83043	Jämtland
+P5	83044	Jämtland
+P5	83047	Jämtland
+P5	83051	Jämtland
+P5	83060	Jämtland
+P5	83067	Jämtland
+P5	83070	Jämtland
+P5	83076	Jämtland
+P5	83080	Jämtland
+P5	83081	Västerbotten
+P5	83086	Jämtland
+P5	83090	Jämtland
+P5	83093	Jämtland
+P5	83301	Jämtland
+P5	83302	Jämtland
+P5	83303	Jämtland
+P5	83304	Jämtland
+P5	83317	Jämtland
+P5	83318	Jämtland
+P5	83319	Jämtland
+P5	83320	Jämtland
+P5	83321	Jämtland
+P5	83322	Jämtland
+P5	83323	Jämtland
+P5	83324	Jämtland
+P5	83326	Jämtland
+P5	83327	Jämtland
+P5	83331	Jämtland
+P5	83332	Jämtland
+P5	83333	Jämtland
+P5	83334	Jämtland
+P5	83335	Jämtland
+P5	83336	Jämtland
+P5	83341	Jämtland
+P5	83348	Jämtland
+P5	83349	Jämtland
+P5	83351	Jämtland
+P5	83359	Jämtland
+P5	83361	Jämtland
+P5	83380	Jämtland
+P5	83381	Jämtland
+P5	83382	Jämtland
+P5	83383	Jämtland
+P5	83384	Jämtland
+P5	83385	Jämtland
+P5	83386	Jämtland
+P5	83387	Jämtland
+P5	83391	Västerbotten
+P5	83392	Jämtland
+P5	83393	Jämtland
+P5	83394	Jämtland
+P5	83395	Jämtland
+P5	83396	Jämtland
+P5	83397	Jämtland
+P5	83398	Jämtland
+P5	83399	Jämtland
+P5	84010	Västernorrland
+P5	84012	Västernorrland
+P5	84013	Jämtland
+P5	84024	Jämtland
+P5	84030	Jämtland
+P5	84031	Jämtland
+P5	84032	Jämtland
+P5	84034	Jämtland
+P5	84035	Jämtland
+P5	84040	Jämtland
+P5	84050	Jämtland
+P5	84058	Jämtland
+P5	84060	Jämtland
+P5	84064	Jämtland
+P5	84067	Jämtland
+P5	84070	Jämtland
+P5	84073	Jämtland
+P5	84080	Jämtland
+P5	84085	Jämtland
+P5	84090	Jämtland
+P5	84091	Jämtland
+P5	84092	Jämtland
+P5	84093	Jämtland
+P5	84094	Jämtland
+P5	84095	Jämtland
+P5	84096	Jämtland
+P5	84097	Jämtland
+P5	84098	Jämtland
+P5	84100	Västernorrland
+P5	84101	Västernorrland
+P5	84102	Västernorrland
+P5	84103	Västernorrland
+P5	84120	Västernorrland
+P5	84121	Västernorrland
+P5	84122	Västernorrland
+P5	84123	Västernorrland
+P5	84131	Västernorrland
+P5	84132	Västernorrland
+P5	84133	Västernorrland
+P5	84134	Västernorrland
+P5	84144	Västernorrland
+P5	84171	Västernorrland
+P5	84172	Västernorrland
+P5	84173	Västernorrland
+P5	84174	Västernorrland
+P5	84175	Jämtland
+P5	84176	Västernorrland
+P5	84177	Jämtland
+P5	84180	Västernorrland
+P5	84181	Västernorrland
+P5	84191	Västernorrland
+P5	84192	Västernorrland
+P5	84193	Västernorrland
+P5	84194	Västernorrland
+P5	84195	Jämtland
+P5	84196	Västernorrland
+P5	84197	Västernorrland
+P5	84198	Västernorrland
+P5	84199	Västernorrland
+P5	86013	Västernorrland
+P5	86025	Västernorrland
+P5	86030	Västernorrland
+P5	86032	Västernorrland
+P5	86033	Västernorrland
+P5	86035	Västernorrland
+P5	86040	Västernorrland
+P5	86041	Jämtland
+P5	88030	Västernorrland
+P5	88037	Västernorrland
+P5	88040	Jämtland
+P5	88041	Västernorrland
+P5	88050	Jämtland
+P5	88051	Jämtland
+P5	88302	Västernorrland
+P5	88303	Jämtland
+P5	88304	Västernorrland
+P5	88305	Jämtland
+P5	88370	Jämtland
+P5	88371	Västernorrland
+P5	88372	Jämtland
+P5	88391	Västernorrland
+P5	88392	Jämtland
+P5	88393	Jämtland
+P5	88394	Jämtland
+P5	88395	Jämtland
+P5	88396	Västernorrland
+P5	88397	Västernorrland
+P5	89035	Västernorrland
+P5	89037	Västernorrland
+P5	89042	Västernorrland
+P5	89050	Västernorrland
+P5	89051	Västernorrland
+P5	89054	Västerbotten
+P5	89501	Västernorrland
+P5	89520	Västernorrland
+P5	89521	Västernorrland
+P5	89522	Västernorrland
+P5	89523	Västernorrland
+P5	89530	Västernorrland
+P5	89540	Västernorrland
+P5	89580	Västernorrland
+P5	89591	Västernorrland
+P5	89592	Västernorrland
+P5	89593	Västernorrland
+P5	89595	Västernorrland
+P5	89597	Västernorrland
+P5	89598	Västernorrland
+P5	89599	Västerbotten
+P5	93010	Västerbotten
+P5	93015	Västerbotten
+P5	93027	Västerbotten
+P5	93047	Västerbotten
+P5	93052	Västerbotten
+P5	93055	Västerbotten
+P5	93061	Västerbotten
+P5	93070	Västerbotten
+P5	93071	Västerbotten
+P5	93072	Västerbotten
+P5	93081	Norrbotten
+P5	93082	Norrbotten
+P5	93085	Norrbotten
+P5	93086	Norrbotten
+P5	93087	Norrbotten
+P5	93088	Norrbotten
+P5	93089	Norrbotten
+P5	93090	Norrbotten
+P5	93091	Norrbotten
+P5	93092	Norrbotten
+P5	93093	Norrbotten
+P5	93095	Norrbotten
+T	abbekås	Skåne
+T	abborrträsk	Norrbotten
+T	abisko	Norrbotten
+T	adak	Västerbotten
+T	adelsö	Stockholm
+T	agnesberg	Västra Götaland
+T	agunnaryd	Kronoberg
+T	alafors	Västra Götaland
+T	alby	Västernorrland
+T	alfta	Gävleborg
+T	alingsås	Västra Götaland
+T	allerum	Skåne
+T	almunge	Uppsala
+T	alnarp	Skåne
+T	alnö	Västernorrland
+T	alsen	Jämtland
+T	alsterbro	Kalmar
+T	alstermo	Kronoberg
+T	altersbruk	Norrbotten
+T	alunda	Uppsala
+T	alvesta	Kronoberg
+T	alvhem	Västra Götaland
+T	ambjörby	Värmland
+T	ambjörnarp	Västra Götaland
+T	ammarnäs	Västerbotten
+T	anderslöv	Skåne
+T	anderstorp	Jönköping
+T	aneby	Jönköping
+T	angered	Västra Götaland
+T	ankarsrum	Kalmar
+T	ankarsvik	Västernorrland
+T	anneberg	Jönköping
+T	annerstad	Kronoberg
+T	aplared	Västra Götaland
+T	arboga	Västmanland
+T	arbrå	Gävleborg
+T	arholma	Stockholm
+T	arild	Skåne
+T	arjeplog	Norrbotten
+T	arkelstorp	Skåne
+T	arlöv	Skåne
+T	arnemark	Norrbotten
+T	arnäsvall	Västernorrland
+T	arvidsjaur	Norrbotten
+T	arvika	Värmland
+T	asarum	Blekinge
+T	askersund	Örebro
+T	askerön	Västra Götaland
+T	askim	Västra Götaland
+T	asmundtorp	Skåne
+T	aspabruk	Örebro
+T	asperö	Västra Götaland
+T	asperöd	Skåne
+T	aspås	Jämtland
+T	avesta	Dalarna
+T	axmar	Gävleborg
+T	axvall	Västra Götaland
+T	backaryd	Blekinge
+T	backe	Jämtland
+T	bagarmossen	Stockholm
+T	ballingslöv	Skåne
+T	bandhagen	Stockholm
+T	bankeryd	Jönköping
+T	bara	Skåne
+T	barnens Ö	Stockholm
+T	barsebäck	Skåne
+T	barsele	Västerbotten
+T	bastuträsk	Västerbotten
+T	beddingestrand	Skåne
+T	bengtsfors	Västra Götaland
+T	berga	Kalmar
+T	bergby	Gävleborg
+T	bergeforsen	Västernorrland
+T	berghem	Västra Götaland
+T	bergkvara	Kalmar
+T	bergshamra	Stockholm
+T	bergsjö	Gävleborg
+T	bergvik	Gävleborg
+T	bestorp	Östergötland
+T	bettna	Södermanland
+T	billeberga	Skåne
+T	billesholm	Skåne
+T	billinge	Skåne
+T	billingsfors	Västra Götaland
+T	bispgården	Jämtland
+T	bjurholm	Västerbotten
+T	bjursås	Dalarna
+T	bjuråker	Gävleborg
+T	bjuv	Skåne
+T	bjÖrklinge	Uppsala
+T	bjärnum	Skåne
+T	bjärred	Skåne
+T	bjärtrå	Västernorrland
+T	bjästa	Västernorrland
+T	björbo	Dalarna
+T	björketorp	Västra Götaland
+T	björkliden	Norrbotten
+T	björklinge	Uppsala
+T	björksele	Västerbotten
+T	björkvik	Södermanland
+T	björkö	Stockholm
+T	björköby	Jönköping
+T	björna	Västernorrland
+T	björneborg	Värmland
+T	björnlunda	Södermanland
+T	blackstad	Kalmar
+T	blankaholm	Kalmar
+T	blattnicksele	Västerbotten
+T	bleket	Västra Götaland
+T	blentarp	Skåne
+T	blidsberg	Västra Götaland
+T	blidö	Stockholm
+T	blomstermåla	Kalmar
+T	blåsmark	Norrbotten
+T	blåviksjön	Västerbotten
+T	bockara	Kalmar
+T	boda glasbruk	Kalmar
+T	boda kyrkby	Dalarna
+T	bodafors	Jönköping
+T	boden	Norrbotten
+T	bograngen	Värmland
+T	bohus	Västra Götaland
+T	bohus-björkö	Västra Götaland
+T	bohus-malmön	Västra Götaland
+T	boliden	Västerbotten
+T	bollebygd	Västra Götaland
+T	bollnäs	Gävleborg
+T	bollstabruk	Västernorrland
+T	bolmsö	Kronoberg
+T	bonässund	Västernorrland
+T	bor	Jönköping
+T	borensberg	Östergötland
+T	borgafjäll	Västerbotten
+T	borghamn	Östergötland
+T	borgholm	Kalmar
+T	borgstena	Västra Götaland
+T	borgvik	Värmland
+T	borlÄnge	Dalarna
+T	borlänge	Dalarna
+T	borrby	Skåne
+T	borås	Västra Götaland
+T	botsmark	Västerbotten
+T	bottnaryd	Västra Götaland
+T	bovallstrand	Västra Götaland
+T	boxholm	Östergötland
+T	brandbergen	Stockholm
+T	brandstorp	Jönköping
+T	brantevik	Skåne
+T	brastad	Västra Götaland
+T	braås	Kronoberg
+T	bredared	Västra Götaland
+T	bredaryd	Jönköping
+T	bredbyn	Västernorrland
+T	brevens bruk	Örebro
+T	bro	Stockholm
+T	broakulla	Kalmar
+T	broaryd	Jönköping
+T	broby	Skåne
+T	broddetorp	Västra Götaland
+T	brokind	Kalmar
+T	bromma	Stockholm
+T	bromölla	Skåne
+T	brottby	Stockholm
+T	bruksvallarna	Jämtland
+T	brunflo	Jämtland
+T	brunskog	Värmland
+T	bruseryd	Jönköping
+T	bruzaholm	Jönköping
+T	bräcke	Jämtland
+T	bräkne hoby	Blekinge
+T	bräkne-hoby	Blekinge
+T	brämhult	Västra Götaland
+T	brännö	Västra Götaland
+T	brålanda	Västra Götaland
+T	brösarp	Skåne
+T	bua	Halland
+T	bullaren	Västra Götaland
+T	bullmark	Västerbotten
+T	bunkeflostrand	Skåne
+T	bureå	Västerbotten
+T	burgsvik	Gotland
+T	burseryd	Jönköping
+T	burträsk	Västerbotten
+T	by kyrkby	Dalarna
+T	bygdeå	Västerbotten
+T	bygdsiljum	Västerbotten
+T	byske	Västerbotten
+T	byxelkrok	Kalmar
+T	bäckefors	Västra Götaland
+T	bälinge	Uppsala
+T	bällinge	Uppsala
+T	bålsta	Uppsala
+T	båstad	Skåne
+T	båtskärsnäs	Norrbotten
+T	börlänga	Dalarna
+T	charlottenberg	Värmland
+T	dala-floda	Dalarna
+T	dala-husby	Dalarna
+T	dala-järna	Dalarna
+T	dalarö	Stockholm
+T	dalby	Skåne
+T	dalhem	Gotland
+T	dals långed	Västra Götaland
+T	dals rostock	Västra Götaland
+T	dalsjöfors	Västra Götaland
+T	dalskog	Västra Götaland
+T	dalstorp	Västra Götaland
+T	dalum	Västra Götaland
+T	danderyd	Stockholm
+T	dannike	Västra Götaland
+T	degeberga	Skåne
+T	degerfors	Örebro
+T	degerhamn	Kalmar
+T	deje	Värmland
+T	delsbo	Gävleborg
+T	dikanäs	Västerbotten
+T	dingle	Västra Götaland
+T	diö	Kronoberg
+T	djura	Dalarna
+T	djurhamn	Stockholm
+T	djurmo	Dalarna
+T	djursholm	Stockholm
+T	djurås	Dalarna
+T	docksta	Västernorrland
+T	domsjö	Västernorrland
+T	domsten	Skåne
+T	donsö	Västra Götaland
+T	dorotea	Västerbotten
+T	drottningholm	Stockholm
+T	drottningskär	Blekinge
+T	duved	Jämtland
+T	dvärsätt	Jämtland
+T	dyltabruk	Örebro
+T	dyrön	Västra Götaland
+T	dösjebro	Skåne
+T	ed	Västra Götaland
+T	edane	Värmland
+T	edsbro	Uppsala
+T	edsbruk	Kalmar
+T	edsbyn	Gävleborg
+T	edsele	Västernorrland
+T	edsvalla	Värmland
+T	ekeby	Skåne
+T	ekenässjön	Jönköping
+T	ekerö	Stockholm
+T	eket	Skåne
+T	ekolsund	Uppsala
+T	ekshärad	Värmland
+T	eksjö	Jönköping
+T	eldsberga	Halland
+T	ellös	Västra Götaland
+T	emmaboda	Kalmar
+T	enebyberg	Stockholm
+T	eneryda	Kronoberg
+T	enhörna	Stockholm
+T	enköping	Uppsala
+T	enskede	Stockholm
+T	enskede gård	Stockholm
+T	enskededalen	Stockholm
+T	enstaberga	Södermanland
+T	enviken	Gävleborg
+T	enånger	Gävleborg
+T	erikslund	Västernorrland
+T	eriksmåla	Kalmar
+T	eringsboda	Blekinge
+T	ersmark	Västerbotten
+T	ervalla	Örebro
+T	eskilstuna	Södermanland
+T	eslöv	Skåne
+T	everöd	Skåne
+T	fagerfjäll	Västra Götaland
+T	fagersanna	Västra Götaland
+T	fagersta	Västmanland
+T	fagervik	Västernorrland
+T	fagerås	Värmland
+T	falkenberg	Halland
+T	falköping	Västra Götaland
+T	falsterbo	Skåne
+T	falun	Dalarna
+T	farhult	Skåne
+T	farsta	Stockholm
+T	fasta	Stockholm
+T	fegen	Halland
+T	fellingsbro	Västmanland
+T	fengersfors	Västra Götaland
+T	figeholm	Kalmar
+T	filipstad	Värmland
+T	finja	Skåne
+T	finnerödja	Örebro
+T	finspång	Östergötland
+T	fiskebäckskil	Västra Götaland
+T	fjugesta	Örebro
+T	fjälkinge	Skåne
+T	fjällbacka	Västra Götaland
+T	fjärdhundra	Västmanland
+T	fjärås	Västra Götaland
+T	flarken	Västerbotten
+T	flen	Södermanland
+T	fleninge	Skåne
+T	flisby	Jönköping
+T	fliseryd	Kalmar
+T	floby	Västra Götaland
+T	floda	Västra Götaland
+T	flyinge	Skåne
+T	fornåsa	Östergötland
+T	fors	Dalarna
+T	forsa	Gävleborg
+T	forsbacka	Gävleborg
+T	forserum	Jönköping
+T	forshaga	Värmland
+T	forsheda	Jönköping
+T	forsvik	Västra Götaland
+T	fotskäl	Västra Götaland
+T	fotö	Västra Götaland
+T	fredrika	Västerbotten
+T	fredriksberg	Dalarna
+T	fredriksdal	Jönköping
+T	fridlevstad	Blekinge
+T	frillesås	Halland
+T	frinnaryd	Jönköping
+T	fristad	Västra Götaland
+T	fritsla	Västra Götaland
+T	frufällan	Västra Götaland
+T	frändefors	Västra Götaland
+T	fränsta	Västernorrland
+T	fröseke	Kalmar
+T	frösön	Jämtland
+T	frövi	Örebro
+T	funäsdalen	Jämtland
+T	furuby	Kronoberg
+T	furudal	Dalarna
+T	furulund	Skåne
+T	furusund	Stockholm
+T	furuvik	Gävleborg
+T	fägelmara	Blekinge
+T	fäker	Jämtland
+T	fällfors	Västerbotten
+T	färentuna	Stockholm
+T	färgelanda	Västra Götaland
+T	färila	Gävleborg
+T	färjestaden	Kalmar
+T	färlöv	Skåne
+T	färnäs	Dalarna
+T	fågelfors	Kalmar
+T	fågelmara	Blekinge
+T	fåker	Jämtland
+T	fårbo	Kalmar
+T	fårö	Gotland
+T	fårösund	Gotland
+T	föllinge	Jämtland
+T	förslöv	Skåne
+T	gagnef	Dalarna
+T	gamleby	Kalmar
+T	gammalkil	Östergötland
+T	gammelstad	Norrbotten
+T	gantofta	Skåne
+T	gargnäs	Västerbotten
+T	garpenberg	Dalarna
+T	garphyttan	Örebro
+T	garsås	Dalarna
+T	gemla	Kronoberg
+T	genarp	Skåne
+T	genevad	Halland
+T	getinge	Halland
+T	gideå	Västernorrland
+T	gimo	Uppsala
+T	gislaved	Jönköping
+T	glanshammar	Örebro
+T	glava	Värmland
+T	glemmingbro	Skåne
+T	glemmingebro	Skåne
+T	glimåkra	Skåne
+T	glommen	Halland
+T	glommersträsk	Norrbotten
+T	glumslöv	Skåne
+T	gnarp	Gävleborg
+T	gnesta	Södermanland
+T	gnosjö	Jönköping
+T	granbergsdal	Örebro
+T	grangärde	Dalarna
+T	graninge	Västernorrland
+T	granö	Västerbotten
+T	grebbestad	Västra Götaland
+T	grevie	Skåne
+T	grillby	Uppsala
+T	grimetom	Halland
+T	grimslöv	Kronoberg
+T	grimstorp	Jönköping
+T	grimsås	Västra Götaland
+T	grisslehamn	Stockholm
+T	grums	Värmland
+T	grundsund	Västra Götaland
+T	grycksbo	Dalarna
+T	gryt	Östergötland
+T	grytgöl	Östergötland
+T	grythyttan	Örebro
+T	gräddö	Stockholm
+T	gränna	Jönköping
+T	gränö	Stockholm
+T	gräsmark	Värmland
+T	gräsmyr	Västerbotten
+T	grästorp	Västra Götaland
+T	gräsö	Uppsala
+T	gråbo	Västra Götaland
+T	grödinge	Stockholm
+T	grönahög	Västra Götaland
+T	grönskåra	Kalmar
+T	grötö	Västra Götaland
+T	gualöv	Skåne
+T	gudhem	Västra Götaland
+T	guldsmedshyttan	Örebro
+T	gullabo	Kalmar
+T	gullaskruv	Kalmar
+T	gullbrandstorp	Halland
+T	gullholmen	Västra Götaland
+T	gullringen	Kalmar
+T	gullspång	Västra Götaland
+T	gunnarn	Västerbotten
+T	gunnarsbyn	Norrbotten
+T	gunnarskog	Värmland
+T	gunnebo	Kalmar
+T	gunnilse	Västra Götaland
+T	gusselby	Örebro
+T	gustafs	Dalarna
+T	gustavsberg	Stockholm
+T	gustavsfors	Värmland
+T	gusum	Östergötland
+T	gysinge	Gävleborg
+T	gyttorp	Örebro
+T	gäddede	Jämtland
+T	gällivare	Norrbotten
+T	gällnöby	Stockholm
+T	gällstad	Västra Götaland
+T	gällö	Jämtland
+T	gärds köpinge	Skåne
+T	gärsnäs	Skåne
+T	gästrike-hammarby	Gävleborg
+T	gävle	Gävleborg
+T	gålö	Stockholm
+T	gånghester	Västra Götaland
+T	gårdsjö	Örebro
+T	göta	Västra Götaland
+T	göteborg	Västra Götaland
+T	götene	Västra Götaland
+T	habo	Jönköping
+T	hackås	Jämtland
+T	hagfors	Värmland
+T	hajom	Västra Götaland
+T	hakenäset	Västra Götaland
+T	hakkas	Norrbotten
+T	hala-floda	Dalarna
+T	hallabro	Blekinge
+T	hallaryd	Kronoberg
+T	hallaröd	Skåne
+T	hallen	Jämtland
+T	hallsberg	Örebro
+T	hallstahammar	Västmanland
+T	hallstavik	Stockholm
+T	halltorp	Kalmar
+T	halmstad	Halland
+T	hamburgsund	Västra Götaland
+T	hamburgsung	Västra Götaland
+T	hammar	Örebro
+T	hammarstrand	Jämtland
+T	hammarö	Värmland
+T	hammenhög	Skåne
+T	hammerdal	Jämtland
+T	hamneda	Kronoberg
+T	hamra	Gävleborg
+T	hamrångefjärden	Gävleborg
+T	hanaskog	Skåne
+T	handen	Stockholm
+T	haninge	Stockholm
+T	haparanda	Norrbotten
+T	harads	Norrbotten
+T	harbo	Uppsala
+T	harestad	Västra Götaland
+T	hargshamn	Uppsala
+T	harlösa	Skåne
+T	harmånger	Gävleborg
+T	harplinge	Halland
+T	harö	Stockholm
+T	hassela	Gävleborg
+T	hasselfors	Örebro
+T	hasslarp	Skåne
+T	hasslö	Blekinge
+T	havdhem	Gotland
+T	haverdal	Halland
+T	havstenssund	Västra Götaland
+T	heberg	Halland
+T	hedared	Västra Götaland
+T	hede	Jämtland
+T	hedekas	Västra Götaland
+T	hedemora	Dalarna
+T	hedenäset	Norrbotten
+T	hedesunda	Gävleborg
+T	helgum	Västernorrland
+T	helsingborg	Skåne
+T	hemavan	Västerbotten
+T	hemmingsmark	Norrbotten
+T	hemse	Gotland
+T	hemsön	Västernorrland
+T	henån	Västra Götaland
+T	herrljunga	Västra Götaland
+T	herräng	Stockholm
+T	hestra	Västra Götaland
+T	hillared	Västra Götaland
+T	hillerstorp	Jönköping
+T	hindås	Västra Götaland
+T	hishult	Halland
+T	hisings backa	Västra Götaland
+T	hisings kärra	Västra Götaland
+T	hjo	Västra Götaland
+T	hjorted	Kalmar
+T	hjortkvarn	Örebro
+T	hjortsberga	Kronoberg
+T	hjälteby	Västra Götaland
+T	hjältevad	Jönköping
+T	hjärnarp	Skåne
+T	hjärtum	Västra Götaland
+T	hjärup	Skåne
+T	hofors	Gävleborg
+T	hok	Jönköping
+T	holm	Halland
+T	holmsjö	Blekinge
+T	holmsund	Västerbotten
+T	holmsveden	Gävleborg
+T	holmön	Västerbotten
+T	holsbybrunn	Jönköping
+T	holsljunga	Västra Götaland
+T	horda	Jönköping
+T	horn	Kalmar
+T	hornmyr	Västerbotten
+T	horred	Västra Götaland
+T	hortlax	Norrbotten
+T	hoting	Jämtland
+T	hova	Västra Götaland
+T	hovmantorp	Kronoberg
+T	hovås	Västra Götaland
+T	huaröd	Skåne
+T	huddinge	Stockholm
+T	huddungeby	Uppsala
+T	hudiksvall	Gävleborg
+T	hult	Jönköping
+T	hultafors	Västra Götaland
+T	hultsfred	Kalmar
+T	hunnebostrand	Västra Götaland
+T	husarö	Stockholm
+T	husby-rekarne	Södermanland
+T	huskvarna	Jönköping
+T	husum	Västernorrland
+T	hyllinge	Skåne
+T	hyltebruk	Halland
+T	hyppeln	Västra Götaland
+T	hyssna	Västra Götaland
+T	hÄrnÖsand	Västernorrland
+T	hägersten	Stockholm
+T	häggenås	Jämtland
+T	häljarp	Skåne
+T	hällaström	Västerbotten
+T	hällefors	Örebro
+T	hälleforsnäs	Södermanland
+T	hällekis	Västra Götaland
+T	hällestad	Östergötland
+T	hällevadsholm	Västra Götaland
+T	hälleviksstrand	Västra Götaland
+T	hällingsjö	Västra Götaland
+T	hällnäs	Västerbotten
+T	hälsö	Västra Götaland
+T	häradsbäck	Kronoberg
+T	härnösand	Västernorrland
+T	härryda	Västra Götaland
+T	hässelby	Stockholm
+T	hässleholm	Skåne
+T	hästveda	Skåne
+T	håcksvik	Västra Götaland
+T	håknäs	Västerbotten
+T	hålanda	Västra Götaland
+T	hållsta	Södermanland
+T	hålta	Västra Götaland
+T	hårsfjärden	Stockholm
+T	håverud	Västra Götaland
+T	höganäs	Skåne
+T	högland	Västerbotten
+T	högsby	Kalmar
+T	högsjö	Örebro
+T	högsäter	Västra Götaland
+T	höje	Värmland
+T	hökerum	Västra Götaland
+T	höljes	Värmland
+T	höllviken	Skåne
+T	hölö	Stockholm
+T	hönö	Västra Götaland
+T	höor	Skåne
+T	hörby	Skåne
+T	hörja	Skåne
+T	hörnefors	Västerbotten
+T	hörnsjö	Västerbotten
+T	höviksnäs	Västra Götaland
+T	idkerberget	Dalarna
+T	idre	Dalarna
+T	iggesund	Gävleborg
+T	ilsbo	Gävleborg
+T	immeln	Skåne
+T	indal	Västernorrland
+T	ingarö	Stockholm
+T	ingatorp	Jönköping
+T	ingelstad	Kronoberg
+T	ingmarsö	Stockholm
+T	insjön	Dalarna
+T	istorp	Västra Götaland
+T	johanneshov	Stockholm
+T	johannishus	Blekinge
+T	jokkmokk	Norrbotten
+T	jonsered	Västra Götaland
+T	jonstorp	Skåne
+T	jordbro	Stockholm
+T	jukkasjärvi	Norrbotten
+T	julita	Södermanland
+T	junosuando	Norrbotten
+T	junsele	Västernorrland
+T	juoksengi	Norrbotten
+T	jÄt	Kronoberg
+T	jäckvik	Norrbotten
+T	jädraås	Gävleborg
+T	jämjö	Blekinge
+T	järbo	Gävleborg
+T	järfalla	Stockholm
+T	järfälla	Stockholm
+T	järlåsa	Uppsala
+T	järna	Stockholm
+T	järnforsen	Kalmar
+T	järpen	Jämtland
+T	järpås	Västra Götaland
+T	järved	Västernorrland
+T	järvsö	Gävleborg
+T	jättendal	Gävleborg
+T	jävrebyn	Norrbotten
+T	jönköping	Jönköping
+T	jönåker	Östergötland
+T	jörlanda	Västra Götaland
+T	jörn	Västerbotten
+T	kainulasjärvi	Norrbotten
+T	kalix	Norrbotten
+T	kalix-nyborg	Norrbotten
+T	kallinge	Blekinge
+T	kalmar	Kalmar
+T	kalv	Västra Götaland
+T	kalvsund	Västra Götaland
+T	kalvsvik	Kronoberg
+T	kalvträsk	Västerbotten
+T	kangos	Norrbotten
+T	kareby	Västra Götaland
+T	karesuando	Norrbotten
+T	karl gustav	Halland
+T	karlholmsbruk	Uppsala
+T	karlsborg	Västra Götaland
+T	karlsborgsverken	Norrbotten
+T	karlshamn	Blekinge
+T	karlskoga	Örebro
+T	karlskrona	Blekinge
+T	karlstad	Värmland
+T	karungi	Norrbotten
+T	katrineholm	Södermanland
+T	kattarp	Skåne
+T	katthammarsvik	Gotland
+T	kil	Värmland
+T	kilafors	Gävleborg
+T	killeberg	Skåne
+T	kilsmo	Örebro
+T	kimstad	Östergötland
+T	kinna	Västra Götaland
+T	kinnahult	Västra Götaland
+T	kinnared	Halland
+T	kinnarp	Västra Götaland
+T	kinnarumma	Västra Götaland
+T	kiruna	Norrbotten
+T	kisa	Östergötland
+T	kista	Stockholm
+T	kittelfjäll	Västerbotten
+T	kivik	Skåne
+T	klagerup	Skåne
+T	klagshamn	Skåne
+T	klagstorp	Skåne
+T	klavreström	Kronoberg
+T	klimpfjäll	Västerbotten
+T	klintehamn	Gotland
+T	klippan	Skåne
+T	klockrike	Östergötland
+T	klädesholmen	Västra Götaland
+T	klässbol	Värmland
+T	klågerup	Skåne
+T	klövedal	Västra Götaland
+T	klövsjö	Jämtland
+T	knislinge	Skåne
+T	knivsta	Uppsala
+T	knutby	Uppsala
+T	knäred	Halland
+T	kode	Västra Götaland
+T	kolbäck	Västmanland
+T	koler	Norrbotten
+T	kolmården	Östergötland
+T	kolsva	Västmanland
+T	konga	Kronoberg
+T	kopparberg	Örebro
+T	koppom	Värmland
+T	korpilombolo	Norrbotten
+T	korsberga	Kronoberg
+T	korskrogen	Gävleborg
+T	koskullskulle	Norrbotten
+T	kosta	Kalmar
+T	kovland	Västernorrland
+T	kramfors	Västernorrland
+T	kristdala	Kalmar
+T	kristiansstad	Skåne
+T	kristianstad	Skåne
+T	kristineberg	Västerbotten
+T	kristinehamn	Värmland
+T	krokom	Jämtland
+T	krylbo	Dalarna
+T	kullavik	Halland
+T	kulltorp	Jönköping
+T	kumla	Örebro
+T	kungens kurva	Stockholm
+T	kungsbacka	Halland
+T	kungsgården	Gävleborg
+T	kungshamn	Västra Götaland
+T	kungsängen	Stockholm
+T	kungsör	Västmanland
+T	kungälv	Västra Götaland
+T	kurravaara	Norrbotten
+T	kusmark	Västerbotten
+T	kvibille	Halland
+T	kvidinge	Skåne
+T	kvikkjokk	Norrbotten
+T	kvissleby	Västernorrland
+T	kvänum	Västra Götaland
+T	kyrkesund	Västra Götaland
+T	kyrkhult	Blekinge
+T	kälarne	Jämtland
+T	källby	Västra Götaland
+T	källö-knippla	Västra Götaland
+T	käringön	Västra Götaland
+T	kärna	Västra Götaland
+T	kättilstorp	Västra Götaland
+T	kävlinge	Skåne
+T	kåbdalis	Norrbotten
+T	kåge	Västerbotten
+T	kågeröd	Skåne
+T	kållekärr	Västra Götaland
+T	kållered	Västra Götaland
+T	kårböle	Gävleborg
+T	köping	Västmanland
+T	köpingebro	Skåne
+T	köpingsvik	Kalmar
+T	köpmanholmen	Västernorrland
+T	köpmannebro	Västra Götaland
+T	köpstadsö	Västra Götaland
+T	lagan	Kronoberg
+T	laholm	Halland
+T	laisvall	Norrbotten
+T	lajksjöberg	Västerbotten
+T	lakene	Värmland
+T	lammhult	Kronoberg
+T	landeryd	Halland
+T	landfjärden	Stockholm
+T	landsbro	Kronoberg
+T	landskrona	Skåne
+T	landvetter	Västra Götaland
+T	lannavaara	Norrbotten
+T	lansjärv	Norrbotten
+T	lappträsk	Norrbotten
+T	larv	Västra Götaland
+T	latikberg	Västerbotten
+T	lavsjön	Västerbotten
+T	laxå	Örebro
+T	lekeryd	Jönköping
+T	leksand	Dalarna
+T	lemesjö	Västernorrland
+T	lenhovda	Kronoberg
+T	lerberget	Skåne
+T	lerdala	Västra Götaland
+T	lerum	Västra Götaland
+T	lesjöfors	Värmland
+T	lessebo	Kronoberg
+T	liatorp	Kronoberg
+T	lidhult	Halland
+T	lidingö	Stockholm
+T	lidköping	Västra Götaland
+T	lidsjöberg	Jämtland
+T	likenäs	Värmland
+T	lilla edet	Västra Götaland
+T	lillhärdal	Jämtland
+T	lillkyrka	Örebro
+T	lillpite	Norrbotten
+T	lima	Dalarna
+T	limhamn	Skåne
+T	limmared	Västra Götaland
+T	linderöd	Skåne
+T	lindesberg	Örebro
+T	lindhem	Östergötland
+T	lindingö	Stockholm
+T	lindome	Västra Götaland
+T	lindås	Kalmar
+T	lingbo	Gävleborg
+T	linghed	Dalarna
+T	linghem	Östergötland
+T	linkÖping	Östergötland
+T	linköping	Östergötland
+T	linneryd	Kronoberg
+T	listerby	Blekinge
+T	lit	Jämtland
+T	ljugarn	Gotland
+T	ljung	Västra Götaland
+T	ljungaverk	Västernorrland
+T	ljungby	Kronoberg
+T	ljungbyhed	Skåne
+T	ljungbyholm	Kalmar
+T	ljungdalen	Jämtland
+T	ljungsarp	Västra Götaland
+T	ljungsbro	Östergötland
+T	ljungskile	Västra Götaland
+T	ljusdal	Gävleborg
+T	ljusfallshammar	Örebro
+T	ljusne	Gävleborg
+T	ljusnedal	Jämtland
+T	ljusterö	Stockholm
+T	ljustorp	Västernorrland
+T	lofsdalen	Jämtland
+T	loftahammar	Kalmar
+T	lomma	Skåne
+T	los	Gävleborg
+T	lotorp	Östergötland
+T	lovikka	Norrbotten
+T	ludvigsberg	Skåne
+T	ludvigsborg	Skåne
+T	ludvika	Dalarna
+T	lugnvik	Västernorrland
+T	luleå	Norrbotten
+T	lund	Skåne
+T	lunde	Västernorrland
+T	lundsbrunn	Västra Götaland
+T	lur	Västra Götaland
+T	lycke	Västra Götaland
+T	lyckeby	Blekinge
+T	lycksele	Västerbotten
+T	lyrestad	Västra Götaland
+T	lysekil	Västra Götaland
+T	lysvik	Värmland
+T	lÖttorp	Kalmar
+T	läckeby	Kalmar
+T	länghem	Västra Götaland
+T	länna	Uppsala
+T	lärbro	Gotland
+T	långaryd	Halland
+T	långasjö	Kalmar
+T	långbäcken	Västerbotten
+T	långsele	Västernorrland
+T	långserud	Värmland
+T	långshyttan	Dalarna
+T	långträsk	Norrbotten
+T	långviksmon	Västernorrland
+T	långås	Halland
+T	löberöd	Skåne
+T	löddeköpinge	Skåne
+T	löderup	Skåne
+T	lödöse	Västra Götaland
+T	lögdeå	Västerbotten
+T	lönashult	Kronoberg
+T	lönneberga	Kalmar
+T	lönsboda	Skåne
+T	löttorp	Kalmar
+T	lövestad	Skåne
+T	lövånger	Västerbotten
+T	malgomaj	Västerbotten
+T	malmberget	Norrbotten
+T	malmbäck	Jönköping
+T	malmköping	Södermanland
+T	malmö	Skåne
+T	malung	Dalarna
+T	malungsfors	Dalarna
+T	malå	Västerbotten
+T	mangskog	Värmland
+T	mantorp	Östergötland
+T	marbäck	Västra Götaland
+T	mariedamm	Örebro
+T	mariefred	Södermanland
+T	marieholm	Skåne
+T	marieholmsbruk	Jönköping
+T	mariestad	Västra Götaland
+T	markaryd	Kronoberg
+T	marmaverken	Gävleborg
+T	marsfjäll	Västerbotten
+T	marstrand	Västra Götaland
+T	matfors	Västernorrland
+T	mattisudden	Norrbotten
+T	mattmar	Jämtland
+T	mellansel	Västernorrland
+T	mellanström	Norrbotten
+T	mellbystrand	Halland
+T	mellerud	Västra Götaland
+T	mellösa	Södermanland
+T	mjällom	Västernorrland
+T	mjöbäck	Västra Götaland
+T	mjöhult	Skåne
+T	mjölby	Östergötland
+T	mlamö	Skåne
+T	mockfjärd	Dalarna
+T	moheda	Kronoberg
+T	moholm	Västra Götaland
+T	moliden	Västernorrland
+T	molkom	Värmland
+T	molkum	Värmland
+T	mollösund	Västra Götaland
+T	mora	Dalarna
+T	morjärv	Norrbotten
+T	morokulien	Värmland
+T	morud	Halland
+T	moskosel	Norrbotten
+T	motala	Östergötland
+T	mullhyttan	Örebro
+T	mullsjö	Jönköping
+T	munkedal	Västra Götaland
+T	munkflohögen	Jämtland
+T	munkfors	Värmland
+T	munsö	Stockholm
+T	muodoslompolo	Norrbotten
+T	murjek	Norrbotten
+T	muskö	Stockholm
+T	myggenäs	Västra Götaland
+T	myresjö	Jönköping
+T	mÖlle	Skåne
+T	märsta	Stockholm
+T	målerås	Kalmar
+T	målilla	Kalmar
+T	målsryd	Västra Götaland
+T	månkarbo	Uppsala
+T	månsarp	Jönköping
+T	månstad	Västra Götaland
+T	mårdaklev	Västra Götaland
+T	mårdsel	Norrbotten
+T	möja	Stockholm
+T	möklinta	Västmanland
+T	mölle	Skåne
+T	mölltorp	Västra Götaland
+T	mölnbo	Stockholm
+T	mölndal	Västra Götaland
+T	mölnlycke	Västra Götaland
+T	mönsterås	Kalmar
+T	mörarp	Skåne
+T	mörbylånga	Kalmar
+T	mörlunda	Kalmar
+T	mörrum	Blekinge
+T	mörsil	Jämtland
+T	nacka	Stockholm
+T	nacka strand	Stockholm
+T	nattavaara	Norrbotten
+T	nattavaaraby	Norrbotten
+T	niemisel	Norrbotten
+T	nikkala	Norrbotten
+T	nissafors	Jönköping
+T	nittorp	Västra Götaland
+T	njurunda	Västernorrland
+T	njutånger	Gävleborg
+T	nol	Västra Götaland
+T	nora	Örebro
+T	noraström	Västernorrland
+T	norberg	Västmanland
+T	nordingrå	Västernorrland
+T	nordkoster	Västra Götaland
+T	nordmaling	Västerbotten
+T	nordmarkshyttan	Värmland
+T	norrahammar	Jönköping
+T	norrala	Gävleborg
+T	norrby	Stockholm
+T	norrfjärden	Norrbotten
+T	norrfors	Västerbotten
+T	norrhult	Kronoberg
+T	norrköping	Östergötland
+T	norrsundet	Gävleborg
+T	norrtalje	Stockholm
+T	norrtälje	Stockholm
+T	norråker	Västerbotten
+T	norsborg	Stockholm
+T	norsholm	Östergötland
+T	norsjö	Västerbotten
+T	nossebro	Västra Götaland
+T	nusnäs	Dalarna
+T	nybro	Kalmar
+T	nye	Jönköping
+T	nygård	Västra Götaland
+T	nyhammar	Dalarna
+T	nyhamnsläge	Skåne
+T	nykil	Östergötland
+T	nykroppa	Värmland
+T	nykvarn	Stockholm
+T	nyköping	Södermanland
+T	nyland	Västernorrland
+T	nymölla	Skåne
+T	nynäshamn	Stockholm
+T	nyvång	Skåne
+T	nyåker	Västerbotten
+T	nälden	Jämtland
+T	nämdö	Stockholm
+T	närkesberg	Örebro
+T	näshulta	Södermanland
+T	nässjö	Jönköping
+T	näsum	Skåne
+T	näsviken	Gävleborg
+T	näsåker	Västernorrland
+T	nättraby	Blekinge
+T	nävekvarn	Södermanland
+T	nävlinge	Skåne
+T	nås	Dalarna
+T	nödinge	Västra Götaland
+T	nösund	Västra Götaland
+T	obbola	Västerbotten
+T	ockelbo	Gävleborg
+T	odensbacken	Örebro
+T	offerdal	Jämtland
+T	olofstorp	Västra Götaland
+T	olofström	Blekinge
+T	olsfors	Västra Götaland
+T	onsala	Halland
+T	ormaryd	Jönköping
+T	ornö	Stockholm
+T	orrefors	Kalmar
+T	orrviken	Jämtland
+T	orsa	Dalarna
+T	osby	Skåne
+T	oskarshamn	Kalmar
+T	oskarström	Halland
+T	otterbäcken	Västra Götaland
+T	oviken	Jämtland
+T	oxelösund	Södermanland
+T	oxie	Skåne
+T	pajala	Norrbotten
+T	partille	Västra Götaland
+T	pauliström	Jönköping
+T	pello	Norrbotten
+T	perstorp	Skåne
+T	pilgrimstad	Jämtland
+T	piteå	Norrbotten
+T	pixbo	Västra Götaland
+T	porjus	Norrbotten
+T	prässebo	Västra Götaland
+T	påarp	Skåne
+T	pålsboda	Örebro
+T	påläng	Norrbotten
+T	påryd	Kalmar
+T	påskallavik	Kalmar
+T	rabbalshede	Västra Götaland
+T	ramdala	Blekinge
+T	ramkvilla	Jönköping
+T	ramlösa	Skåne
+T	ramnäs	Västmanland
+T	ramsberg	Örebro
+T	ramsele	Jämtland
+T	ramsjö	Jämtland
+T	ramvik	Västernorrland
+T	randijaur	Norrbotten
+T	ransta	Västmanland
+T	ransäter	Värmland
+T	reftele	Jönköping
+T	rejmyre	Östergötland
+T	rengsjö	Gävleborg
+T	rentjärn	Västerbotten
+T	resele	Västernorrland
+T	resö	Västra Götaland
+T	riala	Stockholm
+T	riddarhyttan	Västmanland
+T	riksgränsen	Norrbotten
+T	rimbo	Stockholm
+T	rimforsa	Kalmar
+T	ringarum	Östergötland
+T	rinkaby	Skåne
+T	risbäck	Västerbotten
+T	risögrund	Norrbotten
+T	robertsfors	Västerbotten
+T	rockneby	Kalmar
+T	roknäs	Norrbotten
+T	rolfstorp	Halland
+T	romakloster	Gotland
+T	romelanda	Västra Götaland
+T	ronneby	Blekinge
+T	rosenfors	Kalmar
+T	rosersberg	Stockholm
+T	rossön	Jämtland
+T	rosvik	Norrbotten
+T	rottne	Kronoberg
+T	rottneros	Värmland
+T	ruda	Kalmar
+T	rundvik	Västerbotten
+T	runhällen	Uppsala
+T	runmarö	Stockholm
+T	rusksele	Västerbotten
+T	ryd	Blekinge
+T	rydaholm	Kronoberg
+T	rydal	Västra Götaland
+T	rydboholm	Västra Götaland
+T	rydebäck	Skåne
+T	rydsgård	Skåne
+T	rydöbruk	Halland
+T	ryssby	Kronoberg
+T	rÖnneshytta	Örebro
+T	rätan	Jämtland
+T	rättvik	Dalarna
+T	rävlanda	Västra Götaland
+T	råda	Värmland
+T	råneå	Norrbotten
+T	rångedala	Västra Götaland
+T	rånäs	Uppsala
+T	råå	Skåne
+T	röbäck	Västerbotten
+T	rödeby	Blekinge
+T	röfors	Örebro
+T	röke	Skåne
+T	rökå	Västerbotten
+T	rönninge	Stockholm
+T	rönnäng	Västra Götaland
+T	rörbäcksnäs	Dalarna
+T	rörvik	Jönköping
+T	rörö	Västra Götaland
+T	röstånga	Skåne
+T	sala	Västmanland
+T	salbohed	Västmanland
+T	saltsjö-boo	Stockholm
+T	saltsjö-duvnäs	Stockholm
+T	saltsjöbaden	Stockholm
+T	sandared	Västra Götaland
+T	sandarne	Gävleborg
+T	sandhamn	Stockholm
+T	sandhem	Västra Götaland
+T	sandhult	Västra Götaland
+T	sandsjöfors	Jönköping
+T	sandviken	Gävleborg
+T	sandöverken	Västernorrland
+T	sangis	Norrbotten
+T	sankt anna	Östergötland
+T	sankt ibb	Skåne
+T	sankt olof	Skåne
+T	saxdalen	Dalarna
+T	segeltorp	Stockholm
+T	segersta	Gävleborg
+T	seglora	Västra Götaland
+T	segmon	Värmland
+T	sennan	Halland
+T	senoren	Blekinge
+T	seskarö	Norrbotten
+T	sexdrega	Västra Götaland
+T	sibbhult	Skåne
+T	sidensjö	Västernorrland
+T	sifferbo	Dalarna
+T	sigtuna	Stockholm
+T	sikfors	Norrbotten
+T	siljansnäs	Dalarna
+T	silverdalen	Kalmar
+T	simlångsdalen	Halland
+T	simrishamn	Skåne
+T	sjulsmark	Norrbotten
+T	sjuntorp	Västra Götaland
+T	själevad	Västernorrland
+T	sjöbo	Skåne
+T	sjömarken	Västra Götaland
+T	sjötofta	Västra Götaland
+T	sjötorp	Västra Götaland
+T	sjövik	Västra Götaland
+T	skagersvik	Västra Götaland
+T	skanör	Skåne
+T	skara	Västra Götaland
+T	skarpnäck	Stockholm
+T	skattkärr	Värmland
+T	skattungbyn	Dalarna
+T	skebobruk	Stockholm
+T	skee	Västra Götaland
+T	skegrie	Skåne
+T	skelleftehamn	Västerbotten
+T	skellefteå	Västerbotten
+T	skene	Västra Götaland
+T	skephult	Västra Götaland
+T	skepplanda	Västra Götaland
+T	skeppshult	Halland
+T	skillingaryd	Jönköping
+T	skillinge	Skåne
+T	skillingsfors	Värmland
+T	skinnskatteberg	Västmanland
+T	skivarp	Skåne
+T	skog	Västernorrland
+T	skoghall	Värmland
+T	skogstorp	Södermanland
+T	skogås	Stockholm
+T	skokloster	Uppsala
+T	skorped	Västernorrland
+T	skottorp	Halland
+T	skruv	Kalmar
+T	skultuna	Västmanland
+T	skummeslövsstrand	Halland
+T	skurup	Skåne
+T	skutskär	Uppsala
+T	skyllberg	Örebro
+T	skyttorp	Uppsala
+T	skällinge	Halland
+T	skälvik	Stockholm
+T	skänninge	Östergötland
+T	skärblacka	Östergötland
+T	skäret	Skåne
+T	skärhamn	Västra Götaland
+T	skärholmen	Stockholm
+T	skärmholmen	Stockholm
+T	skärplinge	Uppsala
+T	skå	Stockholm
+T	skånes fagerhult	Halland
+T	skåpafors	Västra Götaland
+T	sköldinge	Södermanland
+T	sköllersta	Örebro
+T	sköndal	Stockholm
+T	skövde	Västra Götaland
+T	slite	Gotland
+T	slottsbron	Värmland
+T	slussfors	Västerbotten
+T	slutarp	Västra Götaland
+T	slättåkra	Halland
+T	slöinge	Halland
+T	smedjebacken	Dalarna
+T	smedstorp	Skåne
+T	smygehamn	Skåne
+T	smålandsstenar	Jönköping
+T	smögen	Västra Götaland
+T	snesudden	Norrbotten
+T	solberga	Jönköping
+T	sollebrunn	Västra Götaland
+T	sollefteå	Västernorrland
+T	sollenkroka Ö	Stockholm
+T	sollentuna	Stockholm
+T	sollerön	Dalarna
+T	solna	Stockholm
+T	sommen	Jönköping
+T	sorsele	Västerbotten
+T	sorunda	Stockholm
+T	sparreholm	Södermanland
+T	sparsör	Västra Götaland
+T	spekeröd	Västra Götaland
+T	spånga	Stockholm
+T	staffanstorp	Skåne
+T	stallarholmen	Södermanland
+T	stavsjö	Södermanland
+T	stavsnäs	Stockholm
+T	stavsudda	Stockholm
+T	stehag	Skåne
+T	stenhamra	Stockholm
+T	steninge	Halland
+T	stenkullen	Västra Götaland
+T	stensele	Västerbotten
+T	stensjön	Jönköping
+T	stenstavik	Jämtland
+T	stenstorp	Västra Götaland
+T	stenungsund	Västra Götaland
+T	stigen	Västra Götaland
+T	stigtomta	Södermanland
+T	stillingsön	Västra Götaland
+T	stjärnhov	Södermanland
+T	stjärnsund	Dalarna
+T	stoby	Skåne
+T	stocka	Gävleborg
+T	stockamöllan	Skåne
+T	stockaryd	Jönköping
+T	stockholm	Stockholm
+T	stockholm-arlanda	Stockholm
+T	stockholm-globen	Stockholm
+T	stocksund	Stockholm
+T	stora blåsjön	Jämtland
+T	stora höga	Västra Götaland
+T	stora levene	Västra Götaland
+T	stora mellösa	Örebro
+T	stora skedvi	Dalarna
+T	stora sundby	Södermanland
+T	stora vika	Stockholm
+T	storebro	Kalmar
+T	storfors	Värmland
+T	storlien	Jämtland
+T	storseleby	Västerbotten
+T	storsjö kapell	Jämtland
+T	storsund	Norrbotten
+T	storuman	Västerbotten
+T	storvik	Gävleborg
+T	storå	Örebro
+T	strandudden	Jönköping
+T	strängnäs	Södermanland
+T	stråssa	Örebro
+T	stråtjära	Gävleborg
+T	stråvalla	Halland
+T	strömsbergs bruk	Uppsala
+T	strömsbruk	Gävleborg
+T	strömsholm	Västmanland
+T	strömsnäsbruk	Kronoberg
+T	strömstad	Västra Götaland
+T	strömsund	Jämtland
+T	strövelstorp	Skåne
+T	stugun	Jämtland
+T	sturefors	Östergötland
+T	sturkö	Blekinge
+T	styrsö	Västra Götaland
+T	ställdalen	Örebro
+T	stånga	Gotland
+T	stöde	Västernorrland
+T	stöllet	Värmland
+T	sundborn	Dalarna
+T	sundbyberg	Stockholm
+T	sundsbruk	Västernorrland
+T	sundsvall	Västernorrland
+T	sunhultsbrunn	Jönköping
+T	sunnansjö	Dalarna
+T	sunne	Värmland
+T	sunnemo	Värmland
+T	surahammar	Västmanland
+T	surte	Västra Götaland
+T	svalöv	Skåne
+T	svanavattnet	Västerbotten
+T	svaneholm	Västra Götaland
+T	svanesund	Västra Götaland
+T	svanskog	Värmland
+T	svappavaara	Norrbotten
+T	svartsjö	Stockholm
+T	svartå	Örebro
+T	svedala	Skåne
+T	sveg	Jämtland
+T	svenljunga	Västra Götaland
+T	svensbyn	Norrbotten
+T	svenshögen	Västra Götaland
+T	svenstavik	Jämtland
+T	svängsta	Blekinge
+T	svärdsjö	Dalarna
+T	svärtinge	Östergötland
+T	sydkoster	Västra Götaland
+T	sysslebäck	Värmland
+T	sÄtila	Västra Götaland
+T	säffle	Värmland
+T	sälen	Dalarna
+T	särna	Dalarna
+T	särö	Halland
+T	säter	Dalarna
+T	sätila	Västra Götaland
+T	sävar	Västerbotten
+T	säve	Västra Götaland
+T	sävedalen	Västra Götaland
+T	sävsjö	Jönköping
+T	sävsjöström	Kronoberg
+T	sågmyra	Dalarna
+T	såtenäs	Västra Götaland
+T	söderala	Gävleborg
+T	söderbärke	Dalarna
+T	söderfors	Uppsala
+T	söderhamn	Gävleborg
+T	söderköping	Östergötland
+T	södertälje	Stockholm
+T	söderåkra	Kalmar
+T	södra sandby	Skåne
+T	södra sunderbyn	Norrbotten
+T	södra vi	Kalmar
+T	sölvesborg	Blekinge
+T	sörberge	Västernorrland
+T	sörbygden	Jämtland
+T	sörsjön	Dalarna
+T	söråker	Västernorrland
+T	sösdala	Skåne
+T	sövde	Skåne
+T	taberg	Jönköping
+T	tallåsen	Gävleborg
+T	tandsbyn	Jämtland
+T	tanumshede	Västra Götaland
+T	tavelsjö	Västerbotten
+T	teckomatorp	Skåne
+T	tenhult	Jönköping
+T	tibro	Västra Götaland
+T	tidaholm	Västra Götaland
+T	tidan	Västra Götaland
+T	tierp	Uppsala
+T	timmele	Västra Götaland
+T	timmernabben	Kalmar
+T	timmersdala	Västra Götaland
+T	timrå	Västernorrland
+T	tingsryd	Kronoberg
+T	tingstäde	Gotland
+T	tived	Örebro
+T	tjockö	Stockholm
+T	tjureda	Kronoberg
+T	tjurkö	Blekinge
+T	tjällmo	Östergötland
+T	tjörnarp	Skåne
+T	tobo	Uppsala
+T	toftbyn	Dalarna
+T	tolg	Kronoberg
+T	tollarp	Skåne
+T	tollered	Västra Götaland
+T	tomelilla	Skåne
+T	tommarp	Skåne
+T	tomteboda	Stockholm
+T	torekov	Skåne
+T	torestorp	Västra Götaland
+T	torhamn	Blekinge
+T	tormestorp	Skåne
+T	torna-häkkestad	Skåne
+T	torna-hällestad	Skåne
+T	torpsbruk	Kronoberg
+T	torpshammar	Jämtland
+T	torpshammer	Västernorrland
+T	torsby	Värmland
+T	torshälla	Södermanland
+T	torslanda	Västra Götaland
+T	torsåker	Gävleborg
+T	torsås	Kalmar
+T	torsö	Västra Götaland
+T	torup	Halland
+T	tostared	Västra Götaland
+T	totebo	Kalmar
+T	tranemo	Västra Götaland
+T	transtrand	Dalarna
+T	tranås	Jönköping
+T	traryd	Kronoberg
+T	trehörningsjö	Västerbotten
+T	trekanten	Kalmar
+T	trelleborg	Skåne
+T	trensum	Blekinge
+T	trollhÄttan	Västra Götaland
+T	trollhättan	Västra Götaland
+T	trosa	Södermanland
+T	trädet	Västra Götaland
+T	träslövsläge	Halland
+T	trångsund	Stockholm
+T	trångsviken	Jämtland
+T	tråvad	Västra Götaland
+T	trönödal	Gävleborg
+T	tullinge	Stockholm
+T	tumba	Stockholm
+T	tun	Västra Götaland
+T	tungelsta	Stockholm
+T	tving	Blekinge
+T	tvärred	Västra Götaland
+T	tvärålund	Västerbotten
+T	tvååker	Halland
+T	tygelsjö	Skåne
+T	tynningö	Stockholm
+T	tyresö	Stockholm
+T	tyringe	Skåne
+T	tystberga	Södermanland
+T	täby	Stockholm
+T	täfteå	Västerbotten
+T	tällberg	Dalarna
+T	tänndalen	Jämtland
+T	tännäs	Jämtland
+T	tärendö	Norrbotten
+T	tärnaby	Västerbotten
+T	tärnsjö	Uppsala
+T	tävelsås	Kronoberg
+T	tågarp	Skåne
+T	töckfors	Värmland
+T	töcksfors	Värmland
+T	töllsjö	Västra Götaland
+T	töre	Norrbotten
+T	töreboda	Västra Götaland
+T	tösse	Västra Götaland
+T	ucklum	Västra Götaland
+T	uddebo	Västra Götaland
+T	uddeholm	Värmland
+T	uddevalla	Västra Götaland
+T	ugglarp	Halland
+T	ullared	Halland
+T	ullatti	Norrbotten
+T	ullånger	Västernorrland
+T	ulricehamn	Västra Götaland
+T	ulrika	Östergötland
+T	ulvöhamn	Västernorrland
+T	umeÅ	Västerbotten
+T	umeå	Västerbotten
+T	undenäs	Västra Götaland
+T	undersåker	Jämtland
+T	undrom	Västernorrland
+T	unnaryd	Halland
+T	upphärad	Västra Götaland
+T	upplands väsby	Stockholm
+T	uppsala	Uppsala
+T	urshult	Kronoberg
+T	ursviken	Västerbotten
+T	uråsa	Kronoberg
+T	utansjö	Västernorrland
+T	uttran	Stockholm
+T	utö	Stockholm
+T	vadstena	Östergötland
+T	vaggeryd	Jönköping
+T	vagnhärad	Södermanland
+T	valbo	Gävleborg
+T	valdemarsvik	Östergötland
+T	valla	Södermanland
+T	vallberga	Halland
+T	vallda	Halland
+T	vallentuna	Stockholm
+T	vallhamn	Västra Götaland
+T	vallsta	Gävleborg
+T	vallvik	Gävleborg
+T	valläkra	Skåne
+T	vallåkra	Skåne
+T	valsjöbyn	Jämtland
+T	valskog	Västmanland
+T	vankiva	Skåne
+T	vansbro	Dalarna
+T	vara	Västra Götaland
+T	varberg	Halland
+T	varekil	Västra Götaland
+T	vargön	Västra Götaland
+T	varnhem	Västra Götaland
+T	vartofta	Västra Götaland
+T	vassmolösa	Kalmar
+T	vattholma	Uppsala
+T	vaxholm	Stockholm
+T	vaxjö	Kronoberg
+T	veberöd	Skåne
+T	veddige	Halland
+T	veddinge	Halland
+T	vederslöv	Kronoberg
+T	vedevåg	Örebro
+T	vedum	Västra Götaland
+T	vega	Stockholm
+T	vegby	Västra Götaland
+T	veinge	Halland
+T	vejbystrand	Skåne
+T	vellinge	Skåne
+T	vemdalen	Jämtland
+T	vemhån	Jämtland
+T	venjan	Dalarna
+T	vessigebro	Halland
+T	vettasjärvi	Norrbotten
+T	vidsel	Norrbotten
+T	vikarbyn	Dalarna
+T	vikbolandet	Östergötland
+T	viken	Skåne
+T	vikingstad	Östergötland
+T	vikmanshyttan	Dalarna
+T	viksjö	Västernorrland
+T	viksjöfors	Gävleborg
+T	vilhelmina	Västerbotten
+T	villands vånga	Skåne
+T	villshärad	Halland
+T	vilshult	Skåne
+T	vimmerby	Kalmar
+T	vinberg	Halland
+T	vindelgransele	Västerbotten
+T	vindeln	Västerbotten
+T	vingåker	Södermanland
+T	vinninga	Västra Götaland
+T	vinslöv	Skåne
+T	vintrie	Skåne
+T	virestad	Kronoberg
+T	virsbo	Västmanland
+T	virserum	Kalmar
+T	visby	Gotland
+T	visingsö	Jönköping
+T	viskafors	Västra Götaland
+T	vislanda	Kronoberg
+T	vissefjärda	Kalmar
+T	visseltofta	Skåne
+T	vistträsk	Norrbotten
+T	vitaby	Skåne
+T	vittangi	Norrbotten
+T	vittaryd	Kronoberg
+T	vittinge	Uppsala
+T	vittsjö	Skåne
+T	vittskövle	Skåne
+T	vitå	Norrbotten
+T	vollsjö	Skåne
+T	vormsele	Västerbotten
+T	voxnabruk	Gävleborg
+T	vrena	Södermanland
+T	vreta kloster	Östergötland
+T	vretstorp	Örebro
+T	vrigstad	Jönköping
+T	vrångö	Västra Götaland
+T	vuollerim	Norrbotten
+T	väckelsång	Kronoberg
+T	väddö	Stockholm
+T	väderstad	Östergötland
+T	väja	Västernorrland
+T	vällingby	Stockholm
+T	vänersborg	Västra Götaland
+T	vänge	Uppsala
+T	vännäs	Västerbotten
+T	vännäsby	Västerbotten
+T	värends nöbbele	Kronoberg
+T	väring	Västra Götaland
+T	värmdö	Stockholm
+T	värmlands nysäter	Värmland
+T	värmskog	Värmland
+T	värnamo	Jönköping
+T	värsås	Västra Götaland
+T	väröbacka	Halland
+T	väse	Värmland
+T	västerfärnebo	Västmanland
+T	västerhaninge	Stockholm
+T	västerlanda	Västra Götaland
+T	västerljung	Södermanland
+T	västervik	Kalmar
+T	västerås	Västmanland
+T	västra frölunda	Västra Götaland
+T	västra karup	Skåne
+T	västra näshulta	Södermanland
+T	västra torup	Skåne
+T	västra tunhem	Västra Götaland
+T	västra Ämtervik	Värmland
+T	vätö	Stockholm
+T	växjö	Kronoberg
+T	vålberg	Värmland
+T	vålådalen	Jämtland
+T	våmhus	Dalarna
+T	vårby	Stockholm
+T	vårgårda	Västra Götaland
+T	våxtorp	Halland
+T	ydre	Jönköping
+T	yngsjö	Skåne
+T	ystad	Skåne
+T	ytterby	Västra Götaland
+T	ytterhogdal	Jämtland
+T	yxlan	Stockholm
+T	zinkgruvan	Örebro
+T	Âlandsbro	Västernorrland
+T	Âlvsjö	Stockholm
+T	Ângelholm	Skåne
+T	Älandsbro	Västernorrland
+T	Älekulla	Västra Götaland
+T	Älgarås	Västra Götaland
+T	Älghult	Kronoberg
+T	Älmeboda	Kalmar
+T	Älmestad	Västra Götaland
+T	Älmhult	Kronoberg
+T	Älta	Stockholm
+T	Älvdalen	Dalarna
+T	Älvkarleby	Uppsala
+T	Älvsbyn	Norrbotten
+T	Älvsered	Halland
+T	Älvsjö	Stockholm
+T	Älvängen	Västra Götaland
+T	Äng	Jönköping
+T	Ängelholm	Skåne
+T	Ängelsberg	Västmanland
+T	Äppelbo	Dalarna
+T	Ärla	Södermanland
+T	Äspered	Västra Götaland
+T	Äsperöd	Skåne
+T	Ätran	Halland
+T	Ävsjö	Stockholm
+T	Åby	Östergötland
+T	Åhus	Skåne
+T	Åkarp	Skåne
+T	Åkers styckebruk	Södermanland
+T	Åkersberga	Stockholm
+T	Ålberga	Södermanland
+T	Åled	Halland
+T	Ålem	Kalmar
+T	Åmmeberg	Örebro
+T	Åmotfors	Värmland
+T	Åmotsbruk	Gävleborg
+T	Åmsele	Västerbotten
+T	Åmål	Västra Götaland
+T	Ånge	Västernorrland
+T	Ånimskog	Västra Götaland
+T	Ånäset	Västerbotten
+T	Åre	Jämtland
+T	Årjäng	Värmland
+T	Årsta	Stockholm
+T	Årsta havsbad	Stockholm
+T	Årsunda	Gävleborg
+T	Åryd	Kronoberg
+T	Ås	Jämtland
+T	Åsa	Halland
+T	Åsarna	Jämtland
+T	Åsarp	Västra Götaland
+T	Åsbro	Örebro
+T	Åseda	Kronoberg
+T	Åsele	Västerbotten
+T	Åsenhöga	Jönköping
+T	Åsensbruk	Västra Götaland
+T	Åshammar	Gävleborg
+T	Åskloster	Halland
+T	Åsljunga	Skåne
+T	Åstol	Västra Götaland
+T	Åstorp	Skåne
+T	Åtorp	Örebro
+T	Åtvidaberg	Östergötland
+T	Öckerö	Västra Götaland
+T	Ödeborg	Västra Götaland
+T	Ödeshög	Östergötland
+T	Ödskölt	Västra Götaland
+T	Ödsmål	Västra Götaland
+T	Ödåkra	Skåne
+T	Ödåkra-väla	Skåne
+T	Öje	Dalarna
+T	Öjebyn	Norrbotten
+T	Öjersjö	Västra Götaland
+T	Ölsremma	Västra Götaland
+T	Önnestad	Skåne
+T	Ör	Kronoberg
+T	Örby	Västra Götaland
+T	Örbyhus	Uppsala
+T	Örebro	Örebro
+T	Öregrund	Uppsala
+T	Örkelljunga	Skåne
+T	Örnsköldsvik	Västernorrland
+T	Örsjö	Kalmar
+T	Örsundsbro	Uppsala
+T	Örträsk	Västerbotten
+T	Örviken	Västerbotten
+T	Ösmo	Stockholm
+T	Östansjö	Örebro
+T	Östavall	Västernorrland
+T	Österbybruk	Uppsala
+T	Österbymo	Östergötland
+T	Österfärnebo	Gävleborg
+T	Österhaninge	Stockholm
+T	Österskär	Stockholm
+T	Östersund	Jämtland
+T	Östervåla	Uppsala
+T	Östhammar	Uppsala
+T	Östmark	Värmland
+T	Östra frölunda	Västra Götaland
+T	Östra karup	Skåne
+T	Östra ljungby	Skåne
+T	Östra ryd	Östergötland
+T	Östra sönnarslöv	Skåne
+T	Östra Ämtervik	Värmland
+T	Överhörnäs	Västernorrland
+T	Överkalix	Norrbotten
+T	Överlida	Västra Götaland
+T	Övertorneå	Norrbotten
+T	Överturingen	Jämtland
+T	Överum	Kalmar
+T	Övre soppero	Norrbotten
+T	Öxabäck	Västra Götaland
+T	Öxnevalla	Västra Götaland
+T	älmhult	Kronoberg
+T	älta	Stockholm
+T	ödakra	Skåne
+T	örebro	Örebro
